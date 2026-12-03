@@ -59,9 +59,15 @@ function decode(s: string): string {
 }
 
 async function get(url: string): Promise<string> {
-  const res = await fetch(url, { headers: { 'User-Agent': 'boletin-monitor (civic research)' } });
-  if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
-  return res.text();
+  // The site rate-limits (429) on busy days: wait and retry, honoring Retry-After when sent.
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(url, { headers: { 'User-Agent': 'boletin-monitor (civic research)' } });
+    if (res.ok) return res.text();
+    if ((res.status !== 429 && res.status < 500) || attempt === 5) throw new Error(`${url}: HTTP ${res.status}`);
+    const wait = Number(res.headers.get('retry-after')) || 5 * 2 ** attempt;
+    console.log(`  HTTP ${res.status}, retrying in ${wait}s…`);
+    await new Promise((r) => setTimeout(r, wait * 1000));
+  }
 }
 
 /** date: YYYY-MM-DD */
