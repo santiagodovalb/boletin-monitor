@@ -1,0 +1,1414 @@
+{
+ "date": "2026-12-23",
+ "model": "claude-haiku-5-5",
+ "entries": [
+  {
+   "id": "352241",
+   "rubro": "DECRETOS",
+   "organismo": "SEGURIDAD SOCIAL",
+   "norma": "Decreto 1524/2026",
+   "sumario": "DECTO-2026-1524-APN-PTE - Bono Extraordinario Previsional.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352241/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Presupuesto o fondos",
+    "resumen": "Se otorga un Bono Extraordinario Previsional de hasta $70.000 que se pagará en enero de 2027 a jubilados, pensionados y beneficiarios de la Pensión Universal para el Adulto Mayor y pensiones no contributivas que cobran de ANSES. Para quienes cobran más que el haber mínimo, el monto se ajusta para que el total no supere el mínimo más $70.000.",
+    "afecta_a": "jubilados y pensionados de ANSES, beneficiarios de la Pensión Universal para el Adulto Mayor y de pensiones no contributivas o graciables",
+    "relevancia": "alta",
+    "por_que": "Alcanza a un amplio universo de beneficiarios previsionales con un pago extraordinario de monto significativo."
+   }
+  },
+  {
+   "id": "352242",
+   "rubro": "DECRETOS",
+   "organismo": "COMBUSTIBLES",
+   "norma": "Decreto 1525/2026",
+   "sumario": "DECTO-2026-1525-APN-PTE - Decreto N° 617/2025. Modificación.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352242/20261223",
+   "summary": {
+    "tema": "Impuestos",
+    "tipo": "Modificación de regulación",
+    "resumen": "Posterga hasta el 1° de febrero de 2027 los aumentos del impuesto a los combustibles líquidos que quedaban pendientes para la nafta sin plomo, la nafta virgen y el gasoil, que estaban previstos para aplicarse desde el 1° de enero de 2027. El decreto rige desde el 1° de enero de 2027 y el texto está completo.",
+    "afecta_a": "Consumidores de nafta y gasoil, estaciones de servicio y productores e importadores de combustibles",
+    "relevancia": "alta",
+    "por_que": "Modifica la fecha en que se trasladan a los precios de los combustibles de uso masivo los aumentos de impuestos, lo que alcanza a una gran parte de la población."
+   }
+  },
+  {
+   "id": "352243",
+   "rubro": "DECRETOS",
+   "organismo": "JUSTICIA",
+   "norma": "Decreto 1522/2026",
+   "sumario": "DECTO-2026-1522-APN-PTE - Nombramiento.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352243/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "El Gobierno nombró a Laura Belloqui como jueza de Cámara del Tribunal Oral en lo Criminal y Correccional N° 22 de la Capital Federal, con acuerdo previo del Senado. Es una designación de una magistrada para un tribunal específico.",
+    "afecta_a": "Laura Belloqui y el Tribunal Oral en lo Criminal y Correccional N° 22 de la Capital Federal",
+    "relevancia": "baja",
+    "por_que": "Es un nombramiento puntual de un cargo judicial, sin cambios de reglas para la población en general."
+   }
+  },
+  {
+   "id": "352244",
+   "rubro": "DECRETOS",
+   "organismo": "JUSTICIA",
+   "norma": "Decreto 1520/2026",
+   "sumario": "DECTO-2026-1520-APN-PTE - Nombramiento.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352244/20261223",
+   "summary": {
+    "tema": "Justicia",
+    "tipo": "Designación o renuncia",
+    "resumen": "El Gobierno nombró a Juan Carlos Vallejos como juez del Juzgado Federal de Primera Instancia N° 1 de Corrientes, con acuerdo previo del Senado. La norma rige desde su publicación en el Boletín Oficial.",
+    "afecta_a": "Ciudadanos de Corrientes que litiguen en la justicia federal y el personal de ese juzgado",
+    "relevancia": "baja",
+    "por_que": "Es una designación puntual de un magistrado en un solo juzgado, sin cambios generales en normas o derechos."
+   }
+  },
+  {
+   "id": "352245",
+   "rubro": "DECRETOS",
+   "organismo": "JUSTICIA",
+   "norma": "Decreto 1521/2026",
+   "sumario": "DECTO-2026-1521-APN-PTE - Nombramiento.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352245/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "El Gobierno nombró al doctor Gonzalo Luis Gassull como juez del Juzgado Federal de Primera Instancia N° 1 de San Juan, con acuerdo previo del Senado. Es una designación judicial de un cargo puntual, con efecto desde la publicación del decreto.",
+    "afecta_a": "Ciudadanos de San Juan con causas en el Juzgado Federal N° 1 de esa provincia y el propio designado.",
+    "relevancia": "baja",
+    "por_que": "Es un nombramiento de personal judicial para un cargo específico, sin efectos generales sobre la población."
+   }
+  },
+  {
+   "id": "352246",
+   "rubro": "DECRETOS",
+   "organismo": "MINISTERIO PÚBLICO",
+   "norma": "Decreto 1523/2026",
+   "sumario": "DECTO-2026-1523-APN-PTE - Nombramiento.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352246/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "El Gobierno nombra a Analía Isabel Cascone como Defensora Pública Oficial ante los juzgados y la Cámara Nacional de Apelaciones en lo Civil, Comercial y del Trabajo de la Capital Federal, Defensoría N° 4, con acuerdo previo del Senado. La norma rige desde su publicación.",
+    "afecta_a": "Analía Isabel Cascone y las personas que recurran a la Defensoría Pública N° 4 de Capital Federal en causas civiles, comerciales y laborales.",
+    "relevancia": "baja",
+    "por_que": "Es un nombramiento individual de rutina que no cambia reglas generales para la población."
+   }
+  },
+  {
+   "id": "352247",
+   "rubro": "RESOLUCIONES",
+   "organismo": "CÁMARA NACIONAL ELECTORAL",
+   "norma": "Resolución 74/2026",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352247/20261223",
+   "summary": {
+    "tema": "Organización del Estado",
+    "tipo": "Modificación de regulación",
+    "resumen": "La Cámara Nacional Electoral aprobó dividir el circuito electoral 0500 \"Chos Malal\" de Neuquén y crear cuatro nuevos circuitos (0501 Centro, 0502 Sur, 0503 Este y 0504 Oeste) por el crecimiento de la población. Además, dispuso que las tareas registrales y de administración necesarias para el cambio se empiecen a hacer desde la fecha de comunicación de la resolución, a la espera de la decisión definitiva.",
+    "afecta_a": "Votantes del municipio de Chos Malal (Neuquén) y la Justicia Electoral y organismos de administración electoral del distrito",
+    "relevancia": "baja",
+    "por_que": "Es una reorganización territorial de circuitos electorales en una sola localidad, sin cambios de derechos u obligaciones para la población en general."
+   }
+  },
+  {
+   "id": "352248",
+   "rubro": "RESOLUCIONES",
+   "organismo": "INSTITUTO NACIONAL CENTRAL ÚNICO COORDINADOR DE ABLACIÓN E IMPLANTE",
+   "norma": "Resolución 433/2026",
+   "sumario": "RESFC-2026-433-APN-D#INCUCAI",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352248/20261223",
+   "summary": {
+    "tema": "Salud",
+    "tipo": "Modificación de regulación",
+    "resumen": "El INCUCAI prorroga por ocho meses más el Programa Nacional de Acceso Equitativo al Trasplante de Córneas, que redistribuye córneas entre provincias para reducir tiempos de espera, y actualiza la lista de provincias cedentes y receptoras. El anexo con el listado no se publica en el texto, así que no se puede saber qué provincias entraron o salieron.",
+    "afecta_a": "Personas en lista de espera para trasplante de córnea y equipos de procuración y trasplante de las distintas provincias.",
+    "relevancia": "media",
+    "por_que": "Es una política sectorial de salud con efecto concreto en pacientes de varias jurisdicciones, pero no alcanza a la población general."
+   }
+  },
+  {
+   "id": "352249",
+   "rubro": "RESOLUCIONES",
+   "organismo": "JEFATURA DE GABINETE DE MINISTROS - SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRATIVA",
+   "norma": "Resolución 430/2026",
+   "sumario": "RESOL-2026-430-APN-SCLYA#JGM",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352249/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Designa de forma transitoria, desde el 1 de noviembre de 2026 y por 180 días hábiles, a la Dra. Manuela Santín Bengochea como Directora de Evaluación y Monitoreo de Gestión en la Agencia de Administración de Bienes del Estado, dentro de la Jefatura de Gabinete. El cargo deberá cubrirse por concurso dentro de ese mismo plazo, y el gasto sale de partidas de la propia Agencia.",
+    "afecta_a": "Manuela Santín Bengochea y personal de la Agencia de Administración de Bienes del Estado",
+    "relevancia": "baja",
+    "por_que": "Es una designación transitoria de un cargo puntual dentro de un organismo, sin efectos generales para la población."
+   }
+  },
+  {
+   "id": "352250",
+   "rubro": "RESOLUCIONES",
+   "organismo": "JEFATURA DE GABINETE DE MINISTROS - SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRATIVA",
+   "norma": "Resolución 441/2026",
+   "sumario": "RESOL-2026-441-APN-SCLYA#JGM",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352250/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se prorroga por 180 días hábiles, desde el 21/11/2026, la designación transitoria de Florencia Cecilia Landin como Directora de Relaciones Institucionales en la Unidad Gabinete de Asesores de la Jefatura de Gabinete, con el pago de la Función Ejecutiva Nivel II. La norma también exige cubrir el cargo por concurso o sistema de selección dentro de ese plazo.",
+    "afecta_a": "Florencia Cecilia Landin y el personal de la Jefatura de Gabinete de Ministros",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de una designación puntual dentro de un organismo, sin impacto para la población en general."
+   }
+  },
+  {
+   "id": "352251",
+   "rubro": "RESOLUCIONES",
+   "organismo": "JEFATURA DE GABINETE DE MINISTROS - SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRATIVA",
+   "norma": "Resolución 442/2026",
+   "sumario": "RESOL-2026-442-APN-SCLYA#JGM",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352251/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Designa de forma transitoria, desde el 1° de septiembre de 2026 y por 180 días hábiles, a María José Sánchez Monge como Directora Nacional de Biodiversidad, Relaciones Ambientales y Cooperación, dentro de la Subsecretaría de Ambiente de la Jefatura de Gabinete. El texto aclara que el cargo deberá cubrirse por los sistemas de selección vigentes dentro de ese mismo plazo.",
+    "afecta_a": "María José Sánchez Monge y el personal de la Subsecretaría de Ambiente de la Jefatura de Gabinete de Ministros.",
+    "relevancia": "baja",
+    "por_que": "Es una designación transitoria de un cargo puntual dentro de la administración, sin impacto directo en la población general."
+   }
+  },
+  {
+   "id": "352252",
+   "rubro": "RESOLUCIONES",
+   "organismo": "JEFATURA DE GABINETE DE MINISTROS - SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRATIVA",
+   "norma": "Resolución 443/2026",
+   "sumario": "RESOL-2026-443-APN-SCLYA#JGM",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352252/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se designa de forma transitoria a Melisa Lucía Demetrio como Coordinadora de Planificación y Seguimiento de la Gestión de la Agencia de Acceso a la Información Pública, desde el 1° de abril de 2026 por 180 días hábiles. El cargo deberá cubrirse por concurso dentro de ese mismo plazo.",
+    "afecta_a": "Melisa Lucía Demetrio y el personal de la Agencia de Acceso a la Información Pública",
+    "relevancia": "baja",
+    "por_que": "Es una designación transitoria de un cargo interno de un organismo, sin efectos generales sobre la población."
+   }
+  },
+  {
+   "id": "352253",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO",
+   "norma": "Resolución 493/2026",
+   "sumario": "RESOL-2026-493-APN-MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352253/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se prorroga por 180 días hábiles, desde el 27 de noviembre de 2026, la designación transitoria de Ricardo Martín Demonte como Coordinador del Instituto Román Rosell, dentro de la Secretaría Nacional de Niñez, Adolescencia y Familia del Ministerio de Capital Humano. El cargo deberá cubrirse por concurso dentro de ese mismo plazo.",
+    "afecta_a": "Ricardo Martín Demonte y el personal del Instituto Román Rosell",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de designación de un cargo puntual, sin impacto general en derechos, impuestos o presupuesto."
+   }
+  },
+  {
+   "id": "352254",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO",
+   "norma": "Resolución 494/2026",
+   "sumario": "RESOL-2026-494-APN-MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352254/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se prorroga por 180 días hábiles, desde el 22 de diciembre de 2026, la designación transitoria del arquitecto Gabriel Fernando Seoane como Director General de Infraestructura, Servicios Generales y Patrimonio del Ministerio de Capital Humano, con el suplemento por función ejecutiva correspondiente. El cargo debe cubrirse por concurso o el mecanismo previsto dentro de ese mismo plazo.",
+    "afecta_a": "Gabriel Fernando Seoane y el personal del área de Infraestructura, Servicios Generales y Patrimonio del Ministerio de Capital Humano",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de un cargo puntual dentro de un organismo, sin impacto general en la población."
+   }
+  },
+  {
+   "id": "352255",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO",
+   "norma": "Resolución 495/2026",
+   "sumario": "RESOL-2026-495-APN-MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352255/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se prorroga por 180 días hábiles, desde el 19 de noviembre de 2026, la designación transitoria de Natalia Stella Maris Loiacono como Coordinadora del Hogar Eva Perón, dentro del Ministerio de Capital Humano. Además, el cargo deberá cubrirse por concurso o el sistema de selección vigente en 180 días hábiles desde la notificación.",
+    "afecta_a": "Natalia Stella Maris Loiacono y el personal del Hogar Eva Perón del Ministerio de Capital Humano",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de designación transitoria de un cargo puntual, un trámite interno de personal sin efectos generales."
+   }
+  },
+  {
+   "id": "352256",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO",
+   "norma": "Resolución 496/2026",
+   "sumario": "RESOL-2026-496-APN-MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352256/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se prorroga por 180 días hábiles, desde el 25 de noviembre de 2026, la designación transitoria de Roberto Iván Troncoso como Director de Abordaje Federal de Políticas Familiares en la Secretaría Nacional de Niñez, Adolescencia y Familia del Ministerio de Capital Humano. El cargo debe cubrirse por concurso dentro de ese mismo plazo.",
+    "afecta_a": "Roberto Iván Troncoso y el personal de la Secretaría Nacional de Niñez, Adolescencia y Familia",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de designación transitoria de un cargo puntual, un trámite administrativo interno sin impacto general."
+   }
+  },
+  {
+   "id": "352257",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO",
+   "norma": "Resolución 497/2026",
+   "sumario": "RESOL-2026-497-APN-MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352257/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Prorroga por 180 días hábiles, desde el 19 de noviembre de 2026, la designación transitoria de Gustavo Alberto Spampinato como Coordinador del Hogar Santa Ana, dependiente de la Dirección de Políticas para Adultos Mayores del Ministerio de Capital Humano. El cargo debe cubrirse por concurso o sistema de selección dentro de ese mismo plazo.",
+    "afecta_a": "Gustavo Alberto Spampinato y el personal del Hogar Santa Ana, un centro de atención para adultos mayores dependiente del Ministerio de Capital Humano",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de designación transitoria en un cargo puntual, un trámite administrativo interno sin impacto en derechos u obligaciones de la población general."
+   }
+  },
+  {
+   "id": "352258",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE DEFENSA",
+   "norma": "Resolución 939/2026",
+   "sumario": "RESOL-2026-939-APN-MD",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352258/20261223",
+   "summary": {
+    "tema": "Seguridad y defensa",
+    "tipo": "Licitación o contrato",
+    "resumen": "El Ministerio de Defensa adjudicó a Corporación Costa Sur S.A. la obra de construcción de galpones modulares y obras complementarias en la Base Naval Integrada Ushuaia, por $7.106.730.762,65, con un plazo de ejecución de 548 días corridos desde la firma del acta de inicio. Se desestimaron las ofertas de Condor S.A./Gada S.A., Procon S.R.L. y Constructora Patagonia S.R.L.",
+    "afecta_a": "Empresas constructoras que participaron de la licitación y la Armada Argentina; también proveedores de obra pública en Ushuaia",
+    "relevancia": "media",
+    "por_que": "Es una contratación sectorial de obra pública de gran monto, pero de alcance acotado a una sola obra y a un grupo específico de empresas."
+   }
+  },
+  {
+   "id": "352259",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA",
+   "norma": "Resolución 2191/2026",
+   "sumario": "RESOL-2026-2191-APN-MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352259/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Asigna de forma transitoria, desde el 2 de septiembre de 2026 y por hasta 180 días hábiles, a Marcela Beatriz Sculco las funciones de Directora de Recursos Humanos del SENASA, con el pago de la Función Directiva III. La asignación se extiende hasta que se cubra el cargo de forma definitiva por concurso, sin superar ese plazo.",
+    "afecta_a": "Marcela Beatriz Sculco y personal de recursos humanos del SENASA",
+    "relevancia": "baja",
+    "por_que": "Es una asignación de funciones puntual dentro de un organismo, sin impacto en derechos o presupuesto de la población general."
+   }
+  },
+  {
+   "id": "352260",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA",
+   "norma": "Resolución 2196/2026",
+   "sumario": "RESOL-2026-2196-APN-MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352260/20261223",
+   "summary": {
+    "tema": "Agro",
+    "tipo": "Nueva regulación",
+    "resumen": "El Ministerio de Economía declaró la emergencia y/o desastre agropecuario para las explotaciones ganaderas y apícolas de zonas de islas y anegadizos de varios departamentos de Entre Ríos afectadas por inundaciones de los ríos Paraná y Uruguay, desde el 1° de agosto de 2026 hasta el 31 de julio de 2027. Para acceder a los beneficios de la ley 26.509, los productores deben presentar un certificado de la provincia, y los bancos y ARCA tienen que habilitar los medios para que los gocen.",
+    "afecta_a": "Productores ganaderos y apícolas de La Paz, Paraná, Diamante, Victoria, Gualeguay e Islas del Ibicuy (Entre Ríos) afectados por las inundaciones.",
+    "relevancia": "media",
+    "por_que": "Es una medida sectorial que alcanza a productores de una región específica, aunque con beneficios concretos para ellos."
+   }
+  },
+  {
+   "id": "352261",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA",
+   "norma": "Resolución 2199/2026",
+   "sumario": "RESOL-2026-2199-APN-MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352261/20261223",
+   "summary": {
+    "tema": "Agro",
+    "tipo": "Otro",
+    "resumen": "Declara la emergencia y/o desastre agropecuario por heladas para explotaciones vitivinícolas y frutihortícolas de Cafayate y San Carlos (Salta), desde el 12/09/2026 hasta el 31/03/2028, para acceder a los beneficios de la ley 26.509. El decreto provincial incluía también Molinos y Cachi, pero la resolución nacional solo alcanza a Cafayate y San Carlos.",
+    "afecta_a": "Productores vitivinícolas y frutihortícolas de Cafayate y San Carlos, Salta, afectados por heladas",
+    "relevancia": "media",
+    "por_que": "Es una medida sectorial que beneficia a productores de dos departamentos específicos, sin alcance nacional."
+   }
+  },
+  {
+   "id": "352262",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA",
+   "norma": "Resolución 2200/2026",
+   "sumario": "RESOL-2026-2200-APN-MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352262/20261223",
+   "summary": {
+    "tema": "Agro",
+    "tipo": "Nueva regulación",
+    "resumen": "El Ministerio de Economía declaró la emergencia y/o desastre agropecuario en varias zonas de Catamarca (Tinogasta, Pomán, Santa María, Andalgalá, Belén y Los Ángeles en Capayán) por heladas tardías, desde el 5 de septiembre de 2026 hasta el 5 de septiembre de 2027. Para acceder a los beneficios de la ley 26.509, los productores deberán presentar un certificado de la provincia, y bancos y ARCA deberán habilitar los beneficios previstos en la ley.",
+    "afecta_a": "Productores frutícolas (vid, datileros, nogales, olivos, frutales de carozo y pepita) de las zonas afectadas de Catamarca",
+    "relevancia": "media",
+    "por_que": "Afecta a un sector productivo específico y a una región concreta, aunque implica beneficios económicos para los productores comprendidos."
+   }
+  },
+  {
+   "id": "352263",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA",
+   "norma": "Resolución 2201/2026",
+   "sumario": "RESOL-2026-2201-APN-MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352263/20261223",
+   "summary": {
+    "tema": "Ambiente y energía",
+    "tipo": "Designación o renuncia",
+    "resumen": "El Ministerio de Economía aprobó la adhesión al RIGI (régimen de incentivos para grandes inversiones) del proyecto de petróleo y gas 'Loma Jarillosa Este – Puesto Silva Oeste' en Neuquén, presentado por la unión transitoria liderada por Geopark Argentina, con fecha de adhesión 26/11/2026. El proyecto prevé 52 pozos no convencionales en Vaca Muerta, una planta central de procesamiento y una inversión de unos USD 457 millones en los dos primeros años, con obligación de cumplir la inversión mínima antes del 31/12/2030.",
+    "afecta_a": "Geopark Argentina S.A. y socios de la unión transitoria, proveedores locales de la obra, y el área de Loma Jarillosa Este y Puesto Silva Oeste en el departamento Añelo, Neuquén",
+    "relevancia": "media",
+    "por_que": "Es una aprobación puntual de un proyecto específico dentro de un régimen de incentivos, con impacto relevante en el sector petrolero y en la región, pero no cambia reglas generales para la población."
+   }
+  },
+  {
+   "id": "352264",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA",
+   "norma": "Resolución 2206/2026",
+   "sumario": "RESOL-2026-2206-APN-MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352264/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "El Ministerio de Economía prorroga por 180 días hábiles las designaciones transitorias de varios funcionarios de la Subsecretaría Legal de la Secretaría Legal y Administrativa, y autoriza el pago del suplemento por función ejecutiva. Los nombres y cargos figuran en un anexo que no se publicó en el texto, así que no se pueden identificar acá.",
+    "afecta_a": "Funcionarios de la Subsecretaría Legal del Ministerio de Economía",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de designaciones internas que afecta a un grupo chico de personal del ministerio."
+   }
+  },
+  {
+   "id": "352265",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA",
+   "norma": "Resolución 2209/2026",
+   "sumario": "RESOL-2026-2209-APN-MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352265/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Prorroga por 180 días hábiles, desde el 9 de febrero de 2026, la designación transitoria de Santiago José Ruiz Freites como Subgerente del Centro Regional Andino del Instituto Nacional del Agua, con pago del suplemento por función ejecutiva nivel III. Es una prórroga de un cargo interno de un organismo estatal, sin cambios de alcance general.",
+    "afecta_a": "Santiago José Ruiz Freites y personal del Instituto Nacional del Agua",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de designación en un cargo puntual, un trámite administrativo interno sin efectos sobre la población en general."
+   }
+  },
+  {
+   "id": "352266",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA",
+   "norma": "Resolución 2214/2026",
+   "sumario": "RESOL-2026-2214-APN-MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352266/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "El Ministerio de Economía prorrogó por 180 días hábiles las designaciones transitorias de varios funcionarios del SENASA, en cargos de la estructura del organismo, con el pago del suplemento por función directiva o de jefatura que corresponda. La lista concreta de nombres y cargos está en un anexo que no se publicó en el texto consultado.",
+    "afecta_a": "Funcionarios del SENASA con designaciones transitorias prorrogadas",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de designaciones internas de personal de un organismo, sin cambios generales para la población."
+   }
+  },
+  {
+   "id": "352267",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA",
+   "norma": "Resolución 2216/2026",
+   "sumario": "RESOL-2026-2216-APN-MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352267/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se prorroga por 180 días hábiles, desde el 14 de agosto de 2026, la designación transitoria de Nadia Torres como Subgerente de Asuntos Jurídicos del Instituto Nacional del Agua (INA), con el pago del suplemento por función ejecutiva nivel III.",
+    "afecta_a": "Nadia Torres y el personal del Instituto Nacional del Agua (INA)",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de un cargo puntual dentro de un organismo, sin impacto en derechos u obligaciones de la población en general."
+   }
+  },
+  {
+   "id": "352268",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA - SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA",
+   "norma": "Resolución 272/2026",
+   "sumario": "RESOL-2026-272-APN-SAGYP#MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352268/20261223",
+   "summary": {
+    "tema": "Agro",
+    "tipo": "Nueva regulación",
+    "resumen": "Se autoriza a la empresa AGRO BAYER S.R.L. a comercializar, solo para procesamiento agroindustrial y consumo humano y animal, varias variedades de soja genéticamente modificada (eventos MON-94637-8, MON-94313-8 y sus combinaciones apiladas). Además, la empresa no podrá comercializar para importación ciertas combinaciones hasta obtener aprobación en la Unión Europea.",
+    "afecta_a": "AGRO BAYER S.R.L., productores de soja, procesadoras agroindustriales e importadores de porotos de soja",
+    "relevancia": "media",
+    "por_que": "Regula un producto agrícola específico con impacto en la cadena sojera, aunque no cambia derechos generales de la población."
+   }
+  },
+  {
+   "id": "352269",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA - SECRETARÍA DE ENERGÍA",
+   "norma": "Resolución 356/2026",
+   "sumario": "RESOL-2026-356-APN-SE#MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352269/20261223",
+   "summary": {
+    "tema": "Ambiente y energía",
+    "tipo": "Otro",
+    "resumen": "La Secretaría de Energía autoriza a la empresa GENNEIA S.A. a ingresar como agente generador de almacenamiento al Mercado Eléctrico Mayorista con el parque de baterías BESS Cañada de Gómez, de 36 MW, ubicado en Santa Fe. La medida rige desde su publicación y obliga a CAMMESA a cargarle a la empresa los sobrecostos o penalidades que genere su eventual indisponibilidad.",
+    "afecta_a": "GENNEIA S.A., agentes del Mercado Eléctrico Mayorista, CAMMESA y la EPESF (Empresa Provincial de la Energía de Santa Fe)",
+    "relevancia": "baja",
+    "por_que": "Es un ingreso puntual de un único proyecto al mercado mayorista, sin alcance general para la población ni cambios de reglas."
+   }
+  },
+  {
+   "id": "352270",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA - SECRETARÍA DE TRANSPORTE",
+   "norma": "Resolución 94/2026",
+   "sumario": "RESOL-2026-94-APN-ST#MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352270/20261223",
+   "summary": {
+    "tema": "Transporte e infraestructura",
+    "tipo": "Trámite administrativo",
+    "resumen": "La Secretaría de Transporte aprobó las rendiciones de cuentas de 2022 de 166 empresas de colectivos que recibieron compensaciones tarifarias y cupos de gasoil a precio diferencial, aprobó parcialmente las de 13 empresas y rechazó totalmente las de 2 por no haberlas presentado como corresponde, ordenando iniciar el recupero de los montos de estas últimas. El texto indica que los anexos con los nombres de las empresas no se publican en el Boletín, sino en la edición web.",
+    "afecta_a": "Empresas de transporte automotor de pasajeros beneficiarias del SISTAU, el RCC, la CCP y el cupo de gasoil a precio diferencial, en especial las 2 empresas con rendición rechazada y las 13 con aprobación parcial.",
+    "relevancia": "baja",
+    "por_que": "Es un control administrativo sobre fondos de 2022 que alcanza a un grupo específico de empresas de transporte y no cambia reglas generales para la población."
+   }
+  },
+  {
+   "id": "352271",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA - SECRETARÍA DE TRANSPORTE",
+   "norma": "Resolución 95/2026",
+   "sumario": "RESOL-2026-95-APN-ST#MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352271/20261223",
+   "summary": {
+    "tema": "Transporte e infraestructura",
+    "tipo": "Trámite administrativo",
+    "resumen": "La Secretaría de Transporte aprobó las rendiciones de cuentas de 2023 de 81 empresas de colectivos que recibieron compensaciones tarifarias y cupos de gasoil a precio diferencial. A 13 empresas les aprobó la rendición solo en parte, porque recibieron más fondos de los que gastaron, y ordenó iniciar el cobro de esas diferencias. El detalle de empresas y montos está en los anexos, que no aparecen en el texto y solo se publican en la edición web del Boletín Oficial.",
+    "afecta_a": "Empresas de transporte automotor de pasajeros beneficiarias del SISTAU, el RCC y el cupo de gasoil a precio diferencial, en especial las 13 que deberán devolver fondos",
+    "relevancia": "media",
+    "por_que": "Es regulación sectorial que impacta a un grupo específico de empresas de colectivos y ordena recuperar fondos públicos, aunque no cambia reglas generales para la población."
+   }
+  },
+  {
+   "id": "352272",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE JUSTICIA",
+   "norma": "Resolución 639/2026",
+   "sumario": "RESOL-2026-639-APN-MJ",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352272/20261223",
+   "summary": {
+    "tema": "Organización del Estado",
+    "tipo": "Presupuesto o fondos",
+    "resumen": "Fija el 29 de diciembre de 2026 como fecha límite para pagar la tasa anual 2026 que deben abonar las sociedades por acciones ya inscriptas en la Inspección General de Justicia, cuyo monto depende del capital social y de la cuenta ajuste de capital. Si no se paga a tiempo, se aplica una multa equivalente a una vez y media la tasa de interés mensual del Banco Nación para descuento de documentos comerciales.",
+    "afecta_a": "sociedades por acciones inscriptas en la Inspección General de Justicia",
+    "relevancia": "media",
+    "por_que": "Afecta a un grupo específico de sociedades y fija un vencimiento puntual, sin cambiar el régimen general de tasas."
+   }
+  },
+  {
+   "id": "352273",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE SALUD",
+   "norma": "Resolución 1927/2026",
+   "sumario": "RESOL-2026-1927-APN-MS",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352273/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "El Ministerio de Salud designa de forma transitoria, desde el 1 de diciembre de 2026 y por 180 días hábiles, a Diego Gabriel Chiacchio como Director Nacional de Gestión y Asignación de Apoyos, dentro de la Secretaría Nacional de Discapacidad. La norma también autoriza el pago del suplemento por función ejecutiva y obliga a cubrir el cargo por concurso dentro de ese mismo plazo.",
+    "afecta_a": "Diego Gabriel Chiacchio y el personal de la Dirección Nacional de Gestión y Asignación de Apoyos de la Secretaría Nacional de Discapacidad",
+    "relevancia": "baja",
+    "por_que": "Es una designación transitoria de un cargo puntual dentro de la administración, sin efectos generales sobre la población."
+   }
+  },
+  {
+   "id": "352274",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE SALUD",
+   "norma": "Resolución 1928/2026",
+   "sumario": "RESOL-2026-1928-APN-MS",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352274/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se designa de forma transitoria a la Lic. Virginia Mariconda como Jefa del Servicio Inspección General del Instituto Nacional de Producción de Biológicos (INPB), dependiente de ANLIS, por 180 días hábiles, con el suplemento por función de jefatura. El cargo deberá cubrirse luego por concurso según el convenio colectivo del sector.",
+    "afecta_a": "Personal profesional de ANLIS y del INPB; la designada Virginia Mariconda",
+    "relevancia": "baja",
+    "por_que": "Es una designación transitoria de un cargo puntual dentro de un organismo, sin impacto para la población en general."
+   }
+  },
+  {
+   "id": "352275",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE SALUD",
+   "norma": "Resolución 1931/2026",
+   "sumario": "RESOL-2026-1931-APN-MS",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352275/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "El Ministerio de Salud designa de forma transitoria, por 180 días hábiles, a la farmacéutica Mariana Marcela Ucedo como jefa del Servicio Reactivos Diagnósticos del Instituto Nacional de Producción de Biológicos, dentro de ANLIS, con el suplemento por función de jefatura correspondiente. La medida rige desde su dictado y la cobertura definitiva deberá hacerse por concurso en ese mismo plazo.",
+    "afecta_a": "Mariana Marcela Ucedo y el personal del Servicio Reactivos Diagnósticos del INPB (ANLIS)",
+    "relevancia": "baja",
+    "por_que": "Es una designación transitoria de un cargo puntual dentro de un organismo, sin impacto en el público general."
+   }
+  },
+  {
+   "id": "352276",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE SALUD - SECRETARÍA NACIONAL DE DISCAPACIDAD",
+   "norma": "Resolución 3954/2026",
+   "sumario": "RESOL-2026-3954-APN-SND#MS",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352276/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Sanción",
+    "resumen": "La Secretaría Nacional de Discapacidad suspende el pago de la Pensión No Contributiva por Invalidez Laboral a varios titulares, porque al cruzar datos con el SINTyS se detectaron cambios patrimoniales que no declararon en plazo (15 días hábiles). Los afectados figuran en un Anexo que no se publica por protección de datos personales, y pueden pedir su rehabilitación dentro de los 30 días hábiles desde la notificación presentando documentación que acredite que siguen cumpliendo los requisitos.",
+    "afecta_a": "Titulares de Pensiones No Contributivas por Invalidez Laboral listados en el Anexo I no publicado, con incompatibilidad patrimonial detectada",
+    "relevancia": "media",
+    "por_que": "Afecta a un grupo acotado de beneficiarios individuales y no cambia las reglas generales del programa, aunque implica la pérdida temporal de ingresos para esas personas."
+   }
+  },
+  {
+   "id": "352277",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE SALUD - SECRETARÍA NACIONAL DE DISCAPACIDAD",
+   "norma": "Resolución 3955/2026",
+   "sumario": "RESOL-2026-3955-APN-SND#MS",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352277/20261223",
+   "summary": {
+    "tema": "Salud",
+    "tipo": "Trámite administrativo",
+    "resumen": "La Secretaría Nacional de Discapacidad intima a titulares de Pensiones No Contributivas por Invalidez Laboral listados en un anexo que no se publicó a actualizar sus datos y presentar informes médicos recientes dentro de 30 días hábiles desde la notificación. Si no lo hacen, podrían perder el pago de la pensión.",
+    "afecta_a": "Titulares de Pensiones No Contributivas por Invalidez Laboral incluidos en el Anexo I (nómina no publicada), y sus apoderados o representantes.",
+    "relevancia": "baja",
+    "por_que": "Es un control de vigencia sobre beneficiarios puntuales, aunque para ellos implica un riesgo concreto de suspensión si no presentan la documentación en plazo."
+   }
+  },
+  {
+   "id": "352278",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE SEGURIDAD NACIONAL",
+   "norma": "Resolución 1318/2026",
+   "sumario": "RESOL-2026-1318-APN-MSG",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352278/20261223",
+   "summary": {
+    "tema": "Otros",
+    "tipo": "Sanción",
+    "resumen": "El Ministerio de Seguridad Nacional aplicó una restricción de concurrencia administrativa a siete personas identificadas por incidentes vinculados a la final de la Copa Argentina, prohibiéndoles asistir a eventos deportivos en todo el país por 24 meses desde la fecha de la resolución. La norma no detalla condenas penales; se basa en actuaciones policiales de Santa Fe.",
+    "afecta_a": "Gianluca Vargas, Emanuel Cornejo, Adrián Ezequiel Sotelo, Ramón Eduardo Ortiz, Marcelo Simón Vargas, Felipe Martin Abate y Pedro Oscar González, hinchas identificados en los incidentes",
+    "relevancia": "baja",
+    "por_que": "Afecta a un grupo reducido de personas individualizadas y no cambia reglas generales para el público."
+   }
+  },
+  {
+   "id": "352279",
+   "rubro": "RESOLUCIONES",
+   "organismo": "SECRETARÍA DE CULTURA",
+   "norma": "Resolución 1369/2026",
+   "sumario": "RESOL-2026-1369-APN-SC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352279/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se prorroga por 180 días hábiles, desde el 21/12/2026, la designación transitoria de Gastón Leonardo Pulero como Director Nacional de Integración Federal y Cooperación Internacional Cultural en la Secretaría de Cultura. La norma también obliga a cubrir el cargo por concurso dentro de ese mismo plazo.",
+    "afecta_a": "Personal de la Secretaría de Cultura de la Presidencia y el funcionario designado",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de designación interna de un solo cargo, sin impacto directo en la población general."
+   }
+  },
+  {
+   "id": "352280",
+   "rubro": "RESOLUCIONES",
+   "organismo": "SECRETARÍA DE CULTURA",
+   "norma": "Resolución 1370/2026",
+   "sumario": "RESOL-2026-1370-APN-SC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352280/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se prorroga por 180 días hábiles, desde el 21/12/2026, la designación transitoria de Hernán Gabriel Vazquez como Director del Instituto Nacional de Musicología, dentro de la Secretaría de Cultura. Además, el cargo deberá cubrirse por concurso o el procedimiento de selección previsto en el convenio SINEP dentro de ese mismo plazo.",
+    "afecta_a": "Hernán Gabriel Vazquez y el personal del Instituto Nacional de Musicología",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de un nombramiento puntual de un cargo en un único organismo, sin efectos generales."
+   }
+  },
+  {
+   "id": "352281",
+   "rubro": "RESOLUCIONES",
+   "organismo": "SECRETARÍA DE CULTURA",
+   "norma": "Resolución 1371/2026",
+   "sumario": "RESOL-2026-1371-APN-SC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352281/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se prorroga por 180 días hábiles, desde el 21 de diciembre de 2026, la designación transitoria de Alberto David Negrin como director del Centro Cultural Borges, con pago de la Función Ejecutiva II. El cargo deberá cubrirse por concurso dentro de ese mismo plazo.",
+    "afecta_a": "Alberto David Negrin y el personal del Centro Cultural Borges",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de designación de un funcionario en un cargo puntual, sin impacto general en la población."
+   }
+  },
+  {
+   "id": "352282",
+   "rubro": "RESOLUCIONES",
+   "organismo": "SUPERINTENDENCIA DE SERVICIOS DE SALUD",
+   "norma": "Resolución 2129/2026",
+   "sumario": "RESOL-2026-2129-APN-SSS#MS",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352282/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Designación o renuncia",
+    "resumen": "La Superintendencia de Servicios de Salud inscribe a la Obra Social de Farmacéuticos y Bioquímicos en una sección especial del registro de obras sociales que aceptan afiliados monotributistas dados de baja de otra obra social. Es un trámite de inscripción de una entidad puntual, sin cambios de reglas generales.",
+    "afecta_a": "Obra Social de Farmacéuticos y Bioquímicos y sus futuros afiliados monotributistas provenientes de agentes dados de baja.",
+    "relevancia": "baja",
+    "por_que": "Es una inscripción administrativa de una sola entidad que no cambia derechos ni obligaciones generales."
+   }
+  },
+  {
+   "id": "352283",
+   "rubro": "RESOLUCIONES",
+   "organismo": "SUPERINTENDENCIA DE SERVICIOS DE SALUD",
+   "norma": "Resolución 2143/2026",
+   "sumario": "RESOL-2026-2143-APN-SSS#MS",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352283/20261223",
+   "summary": {
+    "tema": "Salud",
+    "tipo": "Derogación",
+    "resumen": "La Superintendencia de Servicios de Salud rechazó la inscripción definitiva de IMEDICAL S.A. en el Registro Nacional de Entidades de Medicina Prepaga y dio de baja su inscripción provisoria, porque la empresa no presentó la documentación que se le pidió para regularizar su situación. La medida rige desde la publicación de la resolución del 21/12/2026 en el Boletín Oficial.",
+    "afecta_a": "IMEDICAL S.A. (entidad de medicina prepaga) y sus usuarios o afiliados",
+    "relevancia": "media",
+    "por_que": "Afecta a una empresa del sector prepago específica y a sus usuarios, pero no tiene impacto general sobre la población."
+   }
+  },
+  {
+   "id": "352284",
+   "rubro": "RESOLUCIONES GENERALES",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+   "norma": "Resolución General 5938/2026",
+   "sumario": "RESOG-2026-5938-E-ARCA-ARCA - Procedimiento. Intercambio automático de información relativo a cuentas financieras. Resolución General N° 4.056, sus mo...",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352284/20261223",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Modificación de regulación",
+    "resumen": "ARCA sustituye el régimen de información financiera CRS-FATCA para bancos y otras entidades financieras, incorporando las reglas modificadas del Estándar Común de Reporte de la OCDE (dinero electrónico, monedas digitales de bancos centrales y ciertas inversiones en criptoactivos). Las nuevas reglas rigen desde la información del año 2027 en adelante, mientras que los datos de 2026 se informan con el régimen anterior.",
+    "afecta_a": "Instituciones financieras obligadas e instituciones financieras sujetas a declarar (bancos, aseguradoras, fondos comunes de inversión, fideicomisos y otros vehículos financieros), y de forma indirecta los titulares de cuentas financieras en el exterior.",
+    "relevancia": "media",
+    "por_que": "Es una actualización técnica y sectorial que impacta sobre todo a entidades financieras, aunque el texto deriva a anexos que no se transcriben en la nota publicada, por lo que el detalle completo no se puede verificar desde este texto."
+   }
+  },
+  {
+   "id": "352285",
+   "rubro": "RESOLUCIONES GENERALES",
+   "organismo": "MINISTERIO DE ECONOMÍA DE LA PROVINCIA DE CÓRDOBA Y AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+   "norma": "Resolución General Conjunta 5939/2026",
+   "sumario": "RESOG-2026-5939-E-ARCA-ARCA - Régimen de Simplificación para Asociaciones Civiles y Fundaciones de Reducida Escala Económica.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352285/20261223",
+   "summary": {
+    "tema": "Impuestos",
+    "tipo": "Nueva regulación",
+    "resumen": "Crea un régimen simplificado para asociaciones civiles y fundaciones de Córdoba cuyos ingresos brutos anuales no superen el tope de la Categoría H del Régimen Simplificado. En lugar de estados contables completos, deben presentar ante ARCA un Estado de Recursos y Gastos, que también sirve para acreditar la exención de Ganancias. Rige desde su publicación en el Boletín Oficial y se aplica a los ejercicios económicos iniciados desde el 1 de enero de 2026.",
+    "afecta_a": "asociaciones civiles y fundaciones con domicilio en la provincia de Córdoba, inscriptas y controladas por la Dirección General de Inspección de Personas Jurídicas, con ingresos brutos anuales por debajo del tope de la Categoría H",
+    "relevancia": "media",
+    "por_que": "Afecta a un grupo acotado de entidades de Córdoba con obligaciones contables simplificadas, sin cambiar impuestos ni derechos para la población en general."
+   }
+  },
+  {
+   "id": "352286",
+   "rubro": "RESOLUCIONES GENERALES",
+   "organismo": "MINISTERIO DE GOBIERNO, JUSTICIA, TRABAJO Y DERECHOS HUMANOS DE LA PROVINCIA DEL CHACO Y AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+   "norma": "Resolución General Conjunta 5940/2026",
+   "sumario": "RESOG-2026-5940-E-ARCA-ARCA - Asociaciones civiles y simples asociaciones inscriptas y sujetas al control y/o a la fiscalización de la Inspección Gene...",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352286/20261223",
+   "summary": {
+    "tema": "Impuestos",
+    "tipo": "Nueva regulación",
+    "resumen": "Las asociaciones civiles y simples asociaciones de Chaco en la Categoría I (ingresos bajos) presentan ante ARCA un Estado de Recursos y Gastos por la Presentación Única de Balances (PUB), en lugar de estados contables completos, para cumplir con Ganancias y la exención. Rige para ejercicios iniciados desde el 1 de enero de 2026, y quienes deban balances anteriores pueden regularizarse hasta el 31 de diciembre de 2027.",
+    "afecta_a": "Asociaciones civiles y simples asociaciones con sede en Chaco, inscriptas ante la Inspección General de Personas Jurídicas de esa provincia, que estén en la Categoría I y tengan órgano de fiscalización",
+    "relevancia": "media",
+    "por_que": "Es una norma sectorial que simplifica obligaciones contables y fiscales, pero solo alcanza a un tipo de entidad sin fines de lucro de una provincia."
+   }
+  },
+  {
+   "id": "352287",
+   "rubro": "RESOLUCIONES CONJUNTAS",
+   "organismo": "MINISTERIO DE ECONOMÍA - SECRETARÍA DE FINANZAS Y SECRETARÍA DE HACIENDA",
+   "norma": "Resolución Conjunta 73/2026",
+   "sumario": "RESFC-2026-73-APN-SH#MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352287/20261223",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Presupuesto o fondos",
+    "resumen": "Se amplía la emisión de una letra intransferible en dólares con vencimiento en 2031 por USD 5.454.886, que se entrega al Banco Central para cancelar el 60% del octavo cupón de interés de otra letra que vence el 30 de diciembre de 2026. Rige desde el día de su dictado.",
+    "afecta_a": "Banco Central de la República Argentina y Tesoro Nacional; de forma indirecta, tenedores de deuda pública y el presupuesto nacional",
+    "relevancia": "baja",
+    "por_que": "Es una operación técnica de refinanciación entre organismos públicos de un monto acotado, sin efectos directos sobre la población general."
+   }
+  },
+  {
+   "id": "352288",
+   "rubro": "RESOLUCIONES SINTETIZADAS",
+   "organismo": "ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
+   "norma": "Resolución Sintetizada 1101/2026",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352288/20261223",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Presupuesto o fondos",
+    "resumen": "El Directorio del Ente Nacional Regulador del Gas y la Electricidad (ENRE) modificó el Presupuesto 2026 de la Administración Nacional en la parte que le corresponde al organismo, dentro de su Programa 18 (Regulación y Contralor del Mercado Eléctrico). Los montos exactos están en una planilla anexa que no se incluye en el texto publicado, así que no se pueden ver las cifras.",
+    "afecta_a": "ENRE y su área de regulación del mercado eléctrico; no tiene efectos directos sobre usuarios o empresas en lo inmediato.",
+    "relevancia": "baja",
+    "por_que": "Es un ajuste presupuestario interno de un único organismo, sin cambios en derechos, tarifas u obligaciones para la población."
+   }
+  },
+  {
+   "id": "352289",
+   "rubro": "DISPOSICIONES",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+   "norma": "Disposición 174/2026",
+   "sumario": "DI-2026-174-E-ARCA-ARCA",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352289/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Modificación de regulación",
+    "resumen": "ARCA cambió el orden de quién reemplaza al Director Ejecutivo del organismo cuando este no puede ejercer, y ahora el primer reemplazo es el Subdirector General de la Subdirección General Institucional, seguido por los subdirectores de Asuntos Jurídicos y de Administración. La norma rige desde su publicación en el Boletín Oficial.",
+    "afecta_a": "Funcionarios de ARCA y, en general, al funcionamiento interno del organismo cuando el Director Ejecutivo está ausente o impedido",
+    "relevancia": "baja",
+    "por_que": "Es un ajuste interno de la línea de reemplazos dentro del organismo, sin efectos sobre contribuyentes ni sobre derechos u obligaciones de la población."
+   }
+  },
+  {
+   "id": "352290",
+   "rubro": "DISPOSICIONES SINTETIZADAS",
+   "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+   "norma": "Disposición Sintetizada 12713/2026",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352290/20261223",
+   "summary": {
+    "tema": "Otros",
+    "tipo": "Trámite administrativo",
+    "resumen": "El Ente Nacional de Comunicaciones registra a la empresa HOLADECO DISTRIBUIDORA S.R.L. como prestadora de servicios postales (número P.P. 1373), habilitándola a ofrecer carta documento, telegrama, carta confronte y otros servicios con cobertura nacional, y algunos con alcance internacional. También le amplía la cobertura geográfica de encomiendas internacionales y de mensajería urbana en CABA y el AMBA.",
+    "afecta_a": "Usuarios de servicios postales y la empresa HOLADECO DISTRIBUIDORA S.R.L.",
+    "relevancia": "baja",
+    "por_que": "Es un registro administrativo de una sola empresa postal, sin cambios generales en derechos u obligaciones para la población."
+   }
+  },
+  {
+   "id": "352291",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "BANCO DE LA NACIÓN ARGENTINA",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352291/20261223",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Otro",
+    "resumen": "El Banco Nación informa las tasas que aplica a los préstamos con caución de certificados de obra, que se cobran por mes vencido: para MiPyMEs, TAMAR más 6 puntos, y para el resto, TAMAR más 6,50 puntos, según el aviso desde el 28/01/2026. También publica las tasas de descuento de documentos vigentes desde el 11/12/2026 y las tasas activas de préstamos de 17 a 23/12/2026, aunque el aviso no aclara bien las fechas de inicio.",
+    "afecta_a": "Empresas constructoras y clientes del Banco Nación que tomen préstamos con caución de certificados de obra o descuenten documentos, sobre todo MiPyMEs y grandes empresas.",
+    "relevancia": "media",
+    "por_que": "Son tasas de créditos específicos para un sector y tipo de cliente, no un cambio general para toda la población."
+   }
+  },
+  {
+   "id": "352292",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PASO DE LOS LIBRES",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352292/20261223",
+   "summary": {
+    "tema": "Justicia",
+    "tipo": "Trámite administrativo",
+    "resumen": "La Aduana de Paso de los Libres (Corrientes) corre vista en sumarios contenciosos aduaneros a unas 26 personas nombradas por presuntas infracciones de los artículos 985, 986 y 987 del Código Aduanero. Cada una tiene 10 días hábiles para presentar defensa y pruebas, constituir domicilio dentro del radio de la Aduana, y puede extinguir la acción penal pagando el mínimo de la multa y, si corresponde, abandonando la mercadería a favor del Estado. Si no hay oposición fundada en los casos de los artículos 985 a 987, la mercadería se pone a disposición de la Secretaría General de la Presidencia.",
+    "afecta_a": "Personas físicas nombradas en el aviso, sujetas a sumarios aduaneros por presuntas infracciones en Paso de los Libres",
+    "relevancia": "baja",
+    "por_que": "Son casos individuales de control aduanero que no cambian reglas generales para la población."
+   }
+  },
+  {
+   "id": "352293",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352293/20261223",
+   "summary": {
+    "tema": "Comercio e industria",
+    "tipo": "Sanción",
+    "resumen": "La Aduana de Posadas notifica a unas 29 personas que tienen sumarios contenciosos por presuntas infracciones aduaneras. Tienen 10 días hábiles para presentar defensa y pruebas, constituir domicilio en la zona de la Aduana y, si lo eligen, pagar la multa mínima y abandonar la mercadería para extinguir la acción penal. Si no hacen nada, parte de la mercadería podría pasar a disposición de la Secretaría General de la Presidencia. El aviso tiene algunos datos ilegibles o con errores de carga (números de expediente y montos mal escritos), así que conviene verificar cada caso en el Boletín Oficial.",
+    "afecta_a": "Personas físicas imputadas en sumarios aduaneros de la Aduana de Posadas, nombradas en el aviso con su DNI o CI",
+    "relevancia": "baja",
+    "por_que": "Son notificaciones de procedimientos administrativos sobre casos individuales, sin cambios generales de normas ni de impuestos."
+   }
+  },
+  {
+   "id": "352294",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352294/20261223",
+   "summary": {
+    "tema": "Justicia",
+    "tipo": "Trámite administrativo",
+    "resumen": "La Aduana de Posadas notifica por edicto a 15 personas y una empresa, imputadas en causas por infracciones aduaneras, que sus acciones penales se extinguieron por el pago de multas, y que en algunos casos se puede disponer el abandono de mercadería secuestrada. Para ciertos casos también informa que se impulsará el cobro de tributos en dólares. El texto está algo desordenado: en varias filas las columnas de montos no son claras y las multas referidas no se detallan, así que no se pueden confirmar los importes exactos.",
+    "afecta_a": "Personas y una empresa (Expreso Paraguay S.A.) imputadas en causas por infracciones aduaneras tramitadas en la Aduana de Posadas, que no pudieron ser notificadas en su domicilio.",
+    "relevancia": "baja",
+    "por_que": "Es una notificación individual y rutinaria sobre causas concretas, sin cambios generales en normas, impuestos ni derechos para la población."
+   }
+  },
+  {
+   "id": "352295",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352295/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Trámite administrativo",
+    "resumen": "La ARCA cita por diez días a los familiares del agente fallecido Alberto Ángel Martínez para que reclamen el beneficio previsto en el convenio colectivo del organismo y cobren los haberes que le quedaron pendientes. Deben escribir a los correos indicados y presentar documentación que acredite el vínculo, y en algunos casos la declaratoria de herederos.",
+    "afecta_a": "Familiares del agente fallecido Alberto Ángel Martínez (DNI 20.733.630) de la ARCA",
+    "relevancia": "baja",
+    "por_que": "Es un trámite individual de pago de haberes y beneficios a parientes de un agente puntual, sin alcance general."
+   }
+  },
+  {
+   "id": "352296",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+   "norma": "Comunicación \"B\" 13278/2026",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352296/20261223",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Trámite administrativo",
+    "resumen": "El Banco Central fija horarios especiales para el 24 de diciembre de 2026 en el sistema de pagos: el MEP funciona de 8 a 15, con horarios más cortos para billetes y monedas, ALADI, CEDIN, cheques cancelatorios y la compensación de sueldos, que cierra a las 13. El aviso es completo y no tiene cortes ni partes confusas.",
+    "afecta_a": "Bancos y entidades financieras, cámaras de compensación, redes de cajeros y transferencias, y usuarios que hagan pagos o transferencias ese día.",
+    "relevancia": "media",
+    "por_que": "Es un cambio operativo de un solo día que afecta a las entidades del sistema de pagos y a quienes necesiten transferir fondos ese 24 de diciembre, sin modificar derechos ni costos."
+   }
+  },
+  {
+   "id": "352297",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352297/20261223",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Sanción",
+    "resumen": "El INAES ordenó suspender la operatoria de crédito de la Cooperativa de Vivienda, Crédito y Consumo \"Mawlikan\" Limitada, con domicilio en CABA, y abrió un sumario en su contra. El aviso no detalla las causas más allá de citar los incisos c) y d) del artículo 1° de la Resolución 1659/16 y no informa plazos ni efectos concretos para los asociados.",
+    "afecta_a": "Asociados y clientes de crédito de la Cooperativa Mawlikan y personas vinculadas a su operatoria",
+    "relevancia": "media",
+    "por_que": "Es una sanción que afecta a una entidad financiera cooperativa específica y a sus asociados, pero no a una población amplia."
+   }
+  },
+  {
+   "id": "352298",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352298/20261223",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Sanción",
+    "resumen": "El INAES ordenó suspender la operatoria de crédito de la Cooperativa Comunitaria Bonaerense de Provisión de Servicios Públicos, Vivienda, Crédito y Consumo Limitada, de Mar del Plata, y abrió un sumario en su contra. El aviso no detalla los motivos ni el plazo de la suspensión, y solo informa la resolución RESFC-2026-2546-APN-DI#INAES.",
+    "afecta_a": "Asociados y tomadores de crédito de la cooperativa en Mar del Plata, y el propio ente cooperativo sumariado.",
+    "relevancia": "media",
+    "por_que": "Es una sanción sobre una entidad puntual que afecta a su base de asociados y clientes en una región, pero no tiene alcance general para la población."
+   }
+  },
+  {
+   "id": "352299",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352299/20261223",
+   "summary": {
+    "tema": "Agro",
+    "tipo": "Trámite administrativo",
+    "resumen": "La empresa SITKA GROUP SRL pidió inscribir en el Registro Nacional de la Propiedad de Cultivares una variedad de cannabis llamada MAMA AURORA, y el Instituto Nacional de Semillas avisa a terceros interesados. Quien tenga objeciones puede presentarlas dentro de los 30 días desde la publicación del aviso.",
+    "afecta_a": "Obtentores y empresas del sector de semillas de cannabis, y terceros interesados que quieran impugnar la inscripción.",
+    "relevancia": "baja",
+    "por_que": "Es un trámite administrativo de registro de una variedad vegetal que afecta sobre todo a un grupo acotado de empresas del rubro."
+   }
+  },
+  {
+   "id": "352300",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "MINISTERIO DE JUSTICIA",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352300/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Trámite administrativo",
+    "resumen": "El Ministerio de Justicia avisa que la jueza federal de Comodoro Rivadavia, Eva Liliana Parcio, pidió seguir en su cargo al cumplir 75 años, y publica el pedido para que cualquiera pueda consultarlo. Su currículum y antecedentes están en la web del ministerio.",
+    "afecta_a": "La magistrada Eva Liliana Parcio y el Juzgado Federal de Primera Instancia de Comodoro Rivadavia (Chubut).",
+    "relevancia": "baja",
+    "por_que": "Es un trámite de difusión sobre el mantenimiento en el cargo de una sola jueza, sin cambios generales de normas ni de derechos."
+   }
+  },
+  {
+   "id": "352301",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "MINISTERIO DE JUSTICIA - DIRECCIÓN NACIONAL DEL DERECHO DE AUTOR",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352301/20261223",
+   "summary": {
+    "tema": "Otros",
+    "tipo": "Trámite administrativo",
+    "resumen": "La Dirección Nacional del Derecho de Autor publicó el listado de obras presentadas para inscripción entre el 14 y el 18 de diciembre de 2026, según lo exige la ley 11.723. El detalle completo está en anexos que solo se consultan en la edición web del Boletín Oficial, así que el aviso en sí no trae los títulos.",
+    "afecta_a": "Autores, editores y titulares de derechos de obras que pidieron inscripción en el Registro de la Propiedad Intelectual en esas fechas, y quienes consulten el registro público.",
+    "relevancia": "baja",
+    "por_que": "Es un aviso de publicación rutinaria de inscripciones ya presentadas, sin cambios de normas, derechos ni obligaciones."
+   }
+  },
+  {
+   "id": "352302",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "MINISTERIO DE SALUD - SECRETARÍA NACIONAL DE DISCAPACIDAD",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352302/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Trámite administrativo",
+    "resumen": "La Secretaría Nacional de Discapacidad cita a comparecer, en un plazo de 30 días hábiles desde el día siguiente a la última publicación, a titulares de pensiones no contributivas por invalidez laboral que están suspendidas tras auditorías, incluidos los alcanzados por la Resolución 3942/2026. Si no se presentan, la prestación puede caducar; los anexos con los listados están reservados por confidencialidad, así que no se puede saber desde el aviso quiénes son.",
+    "afecta_a": "Titulares de pensiones no contributivas por invalidez laboral con prestaciones suspendidas tras auditorías, incluidos los alcanzados por la Resolución 3942/2026",
+    "relevancia": "alta",
+    "por_que": "Puede terminar en la caducidad de la pensión de personas que dependen de ese ingreso, y la citación alcanza a un grupo amplio de beneficiarios."
+   }
+  },
+  {
+   "id": "352303",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1214/2026",
+   "sumario": "DI-2026-1214-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352303/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Nueva regulación",
+    "resumen": "Se registra un acuerdo salarial entre el gremio UPJET y la empresa Telefónica Móviles Argentina para el personal jerárquico comprendido en los convenios 714/15 y 257/97, con nuevas condiciones de sueldo. El texto no detalla los montos ni las fechas de vigencia, que están en un anexo publicado solo en la web del Boletín Oficial.",
+    "afecta_a": "Personal jerárquico de Telefónica Móviles Argentina representado por UPJET",
+    "relevancia": "baja",
+    "por_que": "Es un acuerdo salarial de alcance acotado a una empresa y un gremio, aunque el texto de la norma no permite conocer los montos concretos."
+   }
+  },
+  {
+   "id": "352304",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1223/2026",
+   "sumario": "DI-2026-1223-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352304/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Trámite administrativo",
+    "resumen": "Se homologa el acuerdo entre la empresa YKK Argentina y los sindicatos de la industria del vestido (SOIVA y FONIVA) que permite suspender personal con el pago de una prestación no remunerativa, en el marco del artículo 223 bis de la Ley de Contrato de Trabajo. El gobierno considera que la aprobación sindical equivale a reconocer la crisis de la empresa, por lo que no se exige el Procedimiento Preventivo de Crisis previo; el acuerdo se aplica a un listado de trabajadores que figura en un documento que no se publica en el texto, y los anexos solo están disponibles en la web del Boletín Oficial.",
+    "afecta_a": "Trabajadores de YKK Argentina incluidos en el listado de suspendidos, y la empresa empleadora",
+    "relevancia": "media",
+    "por_que": "Afecta a una empresa y a un grupo acotado de trabajadores del sector textil, sin cambiar reglas generales para toda la población."
+   }
+  },
+  {
+   "id": "352305",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1217/2026",
+   "sumario": "DI-2026-1217-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352305/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Nueva regulación",
+    "resumen": "Se homologa un acuerdo salarial entre el sindicato SUETRA y la asociación de cooperativas tabacaleras ACOOTAB, que fija nuevas escalas de sueldos para los empleados del sector tabacalero dentro del Convenio Colectivo 410/05. Las fechas de vigencia y los montos concretos están en un anexo que no se publica en el texto, así que no se pueden precisar desde esta nota.",
+    "afecta_a": "empleados del sector tabacalero representados por SUETRA y empleadores nucleados en ACOOTAB",
+    "relevancia": "media",
+    "por_que": "Es un acuerdo sectorial que alcanza a un rubro específico, aunque no a la población general."
+   }
+  },
+  {
+   "id": "352306",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1218/2026",
+   "sumario": "DI-2026-1218-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352306/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Otro",
+    "resumen": "Se homologa un acuerdo salarial para los trabajadores de la industria del cuero y curtiembres, que rige del 1 de setiembre al 30 de noviembre de 2026. Durante esos meses, el 70% del salario se paga como no remunerativo (no suma para aportes ni para jubilación) y el 30% restante como remunerativo, que no puede ser menor al salario mínimo. El texto no detalla las excepciones, que están en un anexo que sólo se publica en la web del Boletín Oficial.",
+    "afecta_a": "Trabajadores de la industria curtidora encuadrados en los convenios 142/75, 196/75 y 125/75, y las empresas del sector como la Cámara de la Industria Curtidora Argentina y la Asociación de Curtidores de la Provincia de Buenos Aires.",
+    "relevancia": "media",
+    "por_que": "Afecta la forma de cobrar el sueldo de un sector específico durante tres meses, pero no tiene alcance general para toda la población."
+   }
+  },
+  {
+   "id": "352307",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1219/2026",
+   "sumario": "DI-2026-1219-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352307/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Otro",
+    "resumen": "El Gobierno homologó un acuerdo entre la empresa Confecciones Seman S.A. y el Sindicato Obrero de la Industria del Vestido y Afines que permite suspender personal con el pago de una prestación no remunerativa, según el artículo 223 bis de la Ley de Contrato de Trabajo. El texto indica que el acuerdo se considera un marco colectivo, sin perjuicio de los derechos individuales de los trabajadores afectados, y el anexo con el listado de personal y el acuerdo completo se publican en la edición web del Boletín Oficial, por lo que no se detallan aquí las fechas ni los montos.",
+    "afecta_a": "Trabajadores de Confecciones Seman S.A. incluidos en el listado de suspensiones y el sindicato del vestido firmante",
+    "relevancia": "baja",
+    "por_que": "Afecta a una sola empresa y a un grupo acotado de trabajadores, sin cambios generales en derechos o impuestos."
+   }
+  },
+  {
+   "id": "352308",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1220/2026",
+   "sumario": "DI-2026-1220-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352308/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Trámite administrativo",
+    "resumen": "El Gobierno homologó un acuerdo entre la empresa HORUS PROTECCION SRL y el sindicato UPSRA que permite suspender personal con el pago de una prestación no remunerativa, en el marco del artículo 223 bis de la Ley de Contrato de Trabajo. La Dirección Nacional de Relaciones y Regulaciones del Trabajo dio por válido el acuerdo sin exigir el Procedimiento Preventivo de Crisis, porque el sindicato lo consintió y se busca preservar los puestos de trabajo. El texto no incluye el listado de trabajadores alcanzados ni la cantidad de suspendidos, que aparecen en anexos publicados solo en la web del Boletín Oficial.",
+    "afecta_a": "Trabajadores de HORUS PROTECCION SRL incluidos en el listado de suspensiones, representados por la Unión Personal de Seguridad de la República Argentina",
+    "relevancia": "media",
+    "por_que": "Afecta a un grupo concreto de trabajadores de una sola empresa, aunque sienta un precedente sobre cómo se homologan suspensiones pactadas con el sindicato."
+   }
+  },
+  {
+   "id": "352309",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1240/2026",
+   "sumario": "DI-2026-1240-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352309/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Nueva regulación",
+    "resumen": "El Gobierno homologó un acuerdo salarial entre el Sindicato de Obreros de Recolección y Barrido y la Asociación de Empresas de Limpieza y Afines (ADEL) que fija nuevas escalas de sueldos dentro del Convenio Colectivo 576/10. Las escalas salariales están en un anexo que no se publica en el texto, y algunas cláusulas (como la Cuarta) quedaron fuera de la homologación.",
+    "afecta_a": "Trabajadores de recolección y barrido y empresas de limpieza afiliadas a ADEL",
+    "relevancia": "media",
+    "por_que": "Es un acuerdo salarial sectorial que impacta a un rubro específico, no a la población general."
+   }
+  },
+  {
+   "id": "352310",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1222/2026",
+   "sumario": "DI-2026-1222-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352310/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Designación o renuncia",
+    "resumen": "El Gobierno homologó un acuerdo entre la empresa YKK Argentina y los sindicatos del vestido (SOIVA y FONIVA) que permite suspender personal con el pago de una prestación no remunerativa, según el artículo 223 bis de la Ley de Contrato de Trabajo. Por el acuerdo, se considera que hubo reconocimiento de la crisis de la empresa y no se exige el procedimiento preventivo de crisis, aunque los trabajadores afectados mantienen sus derechos individuales. La disposición figura como emitida el 22/09/2026, pero su publicación aparece fechada el 23/12/2026 y el texto no incluye los anexos con el listado de personal ni el detalle de las suspensiones, que se publican en la edición web del Boletín Oficial.",
+    "afecta_a": "Personal de YKK Argentina Sociedad Argentina afectado por las suspensiones, y la empresa misma",
+    "relevancia": "baja",
+    "por_que": "Es una homologación de un acuerdo puntual de una sola empresa, aunque implica suspensiones de personal y excepciones al procedimiento de crisis."
+   }
+  },
+  {
+   "id": "352311",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1233/2026",
+   "sumario": "DI-2026-1233-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352311/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Nueva regulación",
+    "resumen": "El Ministerio de Capital Humano homologó un acuerdo salarial entre el Sindicato de Empleados del Caucho y Afines y la Federación Argentina del Neumático, que fija nuevas escalas de sueldos dentro del Convenio Colectivo 402/05. Los anexos con las escalas no se transcriben en el texto y se publican solo en la edición web del Boletín Oficial, por lo que no se pueden ver los montos ni las fechas de vigencia desde esta nota.",
+    "afecta_a": "Trabajadores del sector del caucho y neumáticos representados por el sindicato firmante, y las empresas de la Federación Argentina del Neumático.",
+    "relevancia": "media",
+    "por_que": "Es una regulación sectorial que impacta salarios de un rubro específico, no de la población en general."
+   }
+  },
+  {
+   "id": "352312",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1221/2026",
+   "sumario": "DI-2026-1221-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352312/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Trámite administrativo",
+    "resumen": "Se homologa un acuerdo entre la empresa YKK Argentina y los sindicatos del vestido (SOIVA y FONIVA) que permite suspender personal con el pago de una prestación no remunerativa, según el artículo 223 bis de la Ley de Contrato de Trabajo. La resolución considera que el acuerdo implica un reconocimiento de la crisis de la empresa, por lo que no exige el Procedimiento Preventivo de Crisis previo; el detalle de las suspensiones está en anexos que no se incluyen en este texto.",
+    "afecta_a": "Trabajadores de YKK Argentina incluidos en el listado de suspendidos y, en particular, el personal de esa empresa en el rubro del vestido.",
+    "relevancia": "media",
+    "por_que": "Afecta a un grupo específico de trabajadores de una sola empresa, aunque implica dejar de lado un procedimiento legal de crisis que normalmente es obligatorio."
+   }
+  },
+  {
+   "id": "352313",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1234/2026",
+   "sumario": "DI-2026-1234-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352313/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Trámite administrativo",
+    "resumen": "Se registra un acuerdo salarial firmado por el sindicato ALEARA y la empresa KLP Emprendimientos S.A., que recompone los salarios dentro del Convenio Colectivo de Trabajo 1264/12 \"E\". El texto no detalla los montos ni los porcentajes, que están en los anexos publicados solo en la web del Boletín Oficial.",
+    "afecta_a": "Trabajadores de KLP Emprendimientos S.A. representados por ALEARA (sindicato de juegos de azar, entretenimiento y afines)",
+    "relevancia": "baja",
+    "por_que": "Es un acuerdo que alcanza a una sola empresa y su sindicato, y se trata de un registro administrativo sin cambios generales para la población."
+   }
+  },
+  {
+   "id": "352314",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1216/2026",
+   "sumario": "DI-2026-1216-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352314/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Otro",
+    "resumen": "La Dirección Nacional de Relaciones y Regulaciones del Trabajo homologó dos acuerdos salariales entre el gremio de empleados de escribanos de la Capital Federal y el Colegio de Escribanos de la Ciudad de Buenos Aires, en el marco del Convenio Colectivo 448/06. Los montos y fechas de vigencia están en anexos que no se publicaron en el texto, así que no se pueden detallar acá.",
+    "afecta_a": "Empleados de escribanías de la Ciudad de Buenos Aires y sus empleadores, en el ámbito del Convenio Colectivo 448/06",
+    "relevancia": "media",
+    "por_que": "Afecta los salarios de un sector laboral específico, pero no a la población en general."
+   }
+  },
+  {
+   "id": "352315",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1235/2026",
+   "sumario": "DI-2026-1235-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352315/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Otro",
+    "resumen": "Se registra un acuerdo entre el sindicato de trabajadores de juegos de azar y Casino de Rosario S.A. que establece una gratificación extraordinaria por única vez para los empleados, en el marco del convenio de empresa 1146/10 E. El texto no detalla el monto ni la fecha de pago, porque esos datos están en un anexo que no se publicó en este aviso.",
+    "afecta_a": "Trabajadores del Casino de Rosario S.A. comprendidos en el convenio colectivo de empresa 1146/10 E",
+    "relevancia": "baja",
+    "por_que": "Es el registro de un acuerdo salarial puntual para una sola empresa, sin efectos generales para la población."
+   }
+  },
+  {
+   "id": "352316",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1239/2026",
+   "sumario": "DI-2026-1239-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352316/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se homologa un acuerdo salarial entre la Unión Obrera Metalúrgica y la empresa Siderca que pacta una gratificación extraordinaria de pago único, no remunerativa, dentro del convenio 260/75. Los montos y escalas están en un anexo que no se publica en el texto, así que no se pueden detallar.",
+    "afecta_a": "Trabajadores de Siderca alcanzados por el convenio colectivo 260/75 (metalúrgicos)",
+    "relevancia": "baja",
+    "por_que": "Es un acuerdo salarial puntual de una sola empresa, con efecto limitado a su personal."
+   }
+  },
+  {
+   "id": "352317",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1215/2026",
+   "sumario": "DI-2026-1215-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352317/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Otro",
+    "resumen": "Se homologa un acuerdo entre la Unión Ferroviaria y la empresa Motora Argentina S.A. que establece una gratificación extraordinaria por única vez para los trabajadores alcanzados. El texto no informa el monto ni los detalles, que figuran en un anexo publicado solo en la web del Boletín Oficial, y la norma aclara que las contribuciones empresarias deben administrarse por separado de los fondos sindicales.",
+    "afecta_a": "Trabajadores de Motora Argentina S.A. representados por la Unión Ferroviaria",
+    "relevancia": "baja",
+    "por_que": "Afecta a una sola empresa y a un pago puntual, sin cambios generales en derechos o impuestos."
+   }
+  },
+  {
+   "id": "352318",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1238/2026",
+   "sumario": "DI-2026-1238-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352318/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Otro",
+    "resumen": "Se registra un acuerdo salarial entre el Sindicato de Luz y Fuerza de Mendoza y la distribuidora EDESTESA que fija nuevas condiciones de sueldo dentro del Convenio Colectivo de Empresa 139/95 \"E\". El texto no detalla los montos ni las fechas, porque están en anexos que solo se publican en la web del Boletín Oficial, así que no se pueden precisar desde esta nota.",
+    "afecta_a": "Trabajadores de EDESTESA representados por el Sindicato de Luz y Fuerza de Mendoza",
+    "relevancia": "baja",
+    "por_que": "Es un acuerdo salarial de una sola empresa y región, sin efectos sobre la población general."
+   }
+  },
+  {
+   "id": "352319",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1237/2026",
+   "sumario": "DI-2026-1237-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352319/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Otro",
+    "resumen": "La Dirección Nacional de Relaciones y Regulaciones del Trabajo registra un acuerdo salarial entre el sindicato ALEARA y la empresa New Gaming SRL, que fija nuevas escalas de sueldos para los trabajadores de la empresa. Las sumas pactadas figuran como no remunerativas, y los detalles de las escalas están en un anexo que no se publicó en el Boletín Oficial.",
+    "afecta_a": "Trabajadores de New Gaming SRL representados por ALEARA (juegos de azar, entretenimiento y afines)",
+    "relevancia": "baja",
+    "por_que": "Es un registro de un acuerdo salarial de una sola empresa, sin alcance para la población general."
+   }
+  },
+  {
+   "id": "352320",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1236/2026",
+   "sumario": "DI-2026-1236-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352320/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Nueva regulación",
+    "resumen": "Se homologa un acuerdo salarial entre el sindicato de pasteleros, confiteros, heladeros y pizzeros de Rosario y la Cámara del Helado, que fija nuevas escalas de sueldos dentro del Convenio Colectivo 568/09. Las escalas concretas están en un anexo que no se transcribe en el texto publicado, así que no se pueden ver los montos.",
+    "afecta_a": "trabajadores y empresas de heladerías y rubros afines de Rosario y la Segunda Circunscripción de Santa Fe",
+    "relevancia": "media",
+    "por_que": "Es una norma sectorial que impacta salarios de un rubro y región específicos, sin efectos sobre la población en general."
+   }
+  },
+  {
+   "id": "352321",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1213/2026",
+   "sumario": "DI-2026-1213-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352321/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se registra un acuerdo salarial entre el sindicato APJAE y la Empresa Distribuidora de Electricidad de Mendoza (EDEMSA) que fija nuevas condiciones de sueldo dentro del convenio colectivo 1704/24 \"E\". Los detalles de los montos están en un anexo que no se publica en el texto, sino solo en la web del Boletín Oficial.",
+    "afecta_a": "Personal jerárquico de EDEMSA representado por APJAE",
+    "relevancia": "baja",
+    "por_que": "Es un registro de un acuerdo salarial sectorial que alcanza a un grupo acotado de trabajadores de una sola empresa."
+   }
+  },
+  {
+   "id": "352322",
+   "rubro": "CONVENCIONES COLECTIVAS DE TRABAJO",
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1241/2026",
+   "sumario": "DI-2026-1241-APN-DNRYRT#MCH",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352322/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Otro",
+    "resumen": "Se homologa (aprueba oficialmente) un acuerdo salarial entre el Sindicato de Obreros de Maestranza y la Asociación de Empresas de Limpieza y Afines (ADEL) en el marco del Convenio Colectivo 281/96, con varias cláusulas aclaradas o excluidas por la autoridad. Los anexos con los montos no aparecen en el texto y deben consultarse en la edición web del Boletín Oficial.",
+    "afecta_a": "Trabajadores de maestranza y limpieza encuadrados en el Convenio 281/96 y las empresas de limpieza asociadas a ADEL",
+    "relevancia": "media",
+    "por_que": "Afecta condiciones salariales de un sector específico, pero no cambia reglas generales para toda la población y los montos concretos no se ven en el texto."
+   }
+  },
+  {
+   "id": "352323",
+   "rubro": "AVISOS OFICIALES - ANTERIOR",
+   "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352323/20261223",
+   "summary": {
+    "tema": "Otros",
+    "tipo": "Trámite administrativo",
+    "resumen": "El Banco Central cita por edicto a la empresa Group Imp/Exp Internacional S.A.S. y a Natalia Macarena Clavijo para que comparezcan en su Gerencia de Asuntos Contenciosos en lo Cambiario dentro de 17 días hábiles bancarios, en el marco de un sumario por infracción al régimen penal cambiario. Si no se presentan, se les declarará la rebeldía.",
+    "afecta_a": "Group Imp/Exp Internacional S.A.S. y Natalia Macarena Clavijo, como partes del sumario cambiario N° 8715",
+    "relevancia": "baja",
+    "por_que": "Es una notificación procesal de un caso puntual entre partes identificadas, sin cambios generales de normas ni obligaciones para la población."
+   }
+  },
+  {
+   "id": "352324",
+   "rubro": "AVISOS OFICIALES - ANTERIOR",
+   "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352324/20261223",
+   "summary": {
+    "tema": "Justicia",
+    "tipo": "Trámite administrativo",
+    "resumen": "El Banco Central notifica por edicto a Fátima Edith Medina que tiene cinco días hábiles bancarios para designar abogado defensor, constituir domicilio legal y electrónico y presentarse a dar su descargo en un sumario cambiario (Expediente 383/1423/17, sumario 7422, caratulado Melmet S.A. y otros). Si no se presenta, seguirá la rebeldía ya decretada.",
+    "afecta_a": "Fátima Edith Medina (DNI 24.298.729) y, en el expediente, las empresas Melmet S.A. y otros",
+    "relevancia": "baja",
+    "por_que": "Es una notificación procesal puntual sobre un caso individual, sin efectos generales para la población."
+   }
+  },
+  {
+   "id": "352325",
+   "rubro": "AVISOS OFICIALES - ANTERIOR",
+   "organismo": "GENDARMERÍA NACIONAL ARGENTINA",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352325/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Otro",
+    "resumen": "Gendarmería notifica a un sargento que rechazó su pedido de revisión contra una disposición interna de la fuerza, con lo que se agota la vía administrativa y solo le queda acudir a la Justicia. El aviso no explica el motivo de la sanción o decisión original.",
+    "afecta_a": "Sargento Leonardo Ariel Salvatierra, de Gendarmería Nacional Argentina",
+    "relevancia": "baja",
+    "por_que": "Es una notificación individual sobre un caso interno de personal, sin efectos generales para la población."
+   }
+  },
+  {
+   "id": "352326",
+   "rubro": "AVISOS OFICIALES - ANTERIOR",
+   "organismo": "GENDARMERÍA NACIONAL ARGENTINA",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352326/20261223",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "La Gendarmería Nacional notificó la destitución del sargento Eduardo Antonio Matorras, que queda dado de baja desde su notificación, por la falta gravísima de deserción (ausencia sin justificar más de cinco días y desobediencia a órdenes de presentarse a su unidad). El aviso aclara que puede apelar dentro de los 10 días corridos desde la notificación.",
+    "afecta_a": "El sargento Eduardo Antonio Matorras, personal de la Gendarmería Nacional",
+    "relevancia": "baja",
+    "por_que": "Es una sanción disciplinaria individual que afecta a una sola persona y no tiene impacto general."
+   }
+  },
+  {
+   "id": "352327",
+   "rubro": "AVISOS OFICIALES - ANTERIOR",
+   "organismo": "SUPERINTENDENCIA DE RIESGOS DEL TRABAJO",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352327/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Trámite administrativo",
+    "resumen": "La Superintendencia de Riesgos del Trabajo avisa que ya están disponibles los dictámenes, rectificatorias y aclaratorias de las Comisiones Médicas, y que los plazos legales empiezan a correr al terminar la publicación del edicto. El listado concreto está en un anexo que no viene incluido en este texto, así que no se pueden ver los casos puntuales.",
+    "afecta_a": "Trabajadores y empleadores con casos en Comisiones Médicas por accidentes o enfermedades laborales, y sus representantes",
+    "relevancia": "baja",
+    "por_que": "Es una notificación administrativa de trámite interno sobre casos individuales, sin cambios generales de normas o derechos."
+   }
+  },
+  {
+   "id": "352328",
+   "rubro": "AVISOS OFICIALES - ANTERIOR",
+   "organismo": "SUPERINTENDENCIA DE RIESGOS DEL TRABAJO",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352328/20261223",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Trámite administrativo",
+    "resumen": "La Superintendencia de Riesgos del Trabajo cita a afiliados y damnificados para que se presenten dentro de los cinco días posteriores a la publicación, en los domicilios indicados en un anexo web, y ratifiquen o rectifiquen la intervención de la Comisión Médica para poder programarles una audiencia. Si no se presentan, se cierran las actuaciones. El texto no detalla los nombres de los notificados, que están en el anexo que no llega en este aviso.",
+    "afecta_a": "Afiliados y damnificados de la SRT con trámites abiertos ante Comisiones Médicas",
+    "relevancia": "baja",
+    "por_que": "Es un aviso de notificación individual para casos puntuales dentro de un procedimiento administrativo de rutina."
+   }
+  }
+ ]
+}
