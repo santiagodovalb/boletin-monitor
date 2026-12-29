@@ -1,0 +1,1222 @@
+{
+ "date": "2026-12-29",
+ "model": "claude-haiku-5-5",
+ "entries": [
+  {
+   "id": "352420",
+   "rubro": "LEYES",
+   "organismo": "TRATADOS",
+   "norma": "Ley 27830",
+   "sumario": "Aprobación.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352420/20261229",
+   "summary": {
+    "tema": "Comercio e industria",
+    "tipo": "Nueva regulación",
+    "resumen": "Aprueba por ley el Tratado de Cooperación en Materia de Patentes (PCT), que permite pedir una patente en varios países con una sola solicitud internacional. Argentina deja afuera el Capítulo II (examen preliminar internacional) y el texto no indica desde cuándo rige; los anexos no están en esta publicación y hay que consultarlos en la web del Boletín Oficial.",
+    "afecta_a": "Inventores, empresas y estudios que tramitan patentes en Argentina o en el exterior, y la oficina nacional de patentes (INPI)",
+    "relevancia": "media",
+    "por_que": "Afecta a un sector específico (propiedad intelectual y patentes) y no cambia obligaciones para la población general."
+   }
+  },
+  {
+   "id": "352421",
+   "rubro": "LEYES",
+   "organismo": "",
+   "norma": "Decreto 1539/2026",
+   "sumario": "DECTO-2026-1539-APN-PTE - Promúlgase la Ley Nº 27.830.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352421/20261229",
+   "summary": {
+    "tema": "Otros",
+    "tipo": "Nueva regulación",
+    "resumen": "El Poder Ejecutivo promulgó la Ley Nº 27.830, sancionada por el Congreso el 19 de noviembre de 2026, con sus anexos, que se publicó en el Boletín Oficial el 29/12/2026. El texto solo es el decreto de promulgación: no incluye el contenido de la ley ni de los anexos, así que no se puede saber qué cambia en concreto. Que el decreto se comunique también al Ministerio de Relaciones Exteriores, Comercio Internacional y Culto sugiere un tema internacional o comercial, pero no está confirmado.",
+    "afecta_a": "No se puede determinar con el texto disponible; habría que consultar la ley 27.830 y sus anexos.",
+    "relevancia": "media",
+    "por_que": "Es una ley nueva que puede tener alcance general, pero sin el texto de la ley no se puede evaluar su impacto real."
+   }
+  },
+  {
+   "id": "352422",
+   "rubro": "DECRETOS",
+   "organismo": "PODER EJECUTIVO",
+   "norma": "Decreto 1544/2026",
+   "sumario": "DECTO-2026-1544-APN-PTE - Adóptanse las disposiciones de las Resoluciones del Grupo Mercado Común.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352422/20261229",
+   "summary": {
+    "tema": "Comercio e industria",
+    "tipo": "Modificación de regulación",
+    "resumen": "El Gobierno incorpora al derecho argentino cambios aprobados en el Mercosur sobre la Nomenclatura Común y el Arancel Externo Común, con vigencia desde la publicación en el Boletín Oficial. Entre otros puntos, pone en 0% el derecho de importación para sistemas de almacenamiento de energía en baterías (BESS) con convertidores PCS, vinculados a una convocatoria de energía eléctrica, y ajusta listas de excepciones al reintegro a la exportación y de bienes de informática y telecomunicaciones. Los anexos con el detalle de posiciones arancelarias no se publicaron en el texto recibido, así que no se pueden verificar los productos exactos alcanzados.",
+    "afecta_a": "importadores de mercadería alcanzada por la Nomenclatura Común del Mercosur, empresas del sector energético y de almacenamiento de baterías, exportadores de los productos incluidos en la lista de excepciones al reintegro",
+    "relevancia": "media",
+    "por_que": "Es una modificación arancelaria sectorial que impacta en importadores y exportadores específicos, sin alcanzar de forma general a toda la población."
+   }
+  },
+  {
+   "id": "352423",
+   "rubro": "DECRETOS",
+   "organismo": "PODER EJECUTIVO",
+   "norma": "Decreto 1531/2026",
+   "sumario": "DECTO-2026-1531-APN-PTE - Decreto Nº 524/2025. Modificación.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352423/20261229",
+   "summary": {
+    "tema": "Organización del Estado",
+    "tipo": "Modificación de regulación",
+    "resumen": "Cambia el trámite para obtener la ciudadanía argentina por inversión: el extranjero puede hacer la inversión antes de pedirla o comprometerse a hacerla al presentar la solicitud, pero debe concretarla antes de que se le otorgue la ciudadanía. Desde la presentación hay que adjuntar un informe de verificación de antecedentes y del origen lícito de los fondos, y hay que acreditar residencia en el país según la Ley de Migraciones; también se regula que menores y personas con capacidad restringida inviertan por medio de sus representantes. Rige desde su publicación en el Boletín Oficial.",
+    "afecta_a": "Extranjeros que quieran acceder a la ciudadanía argentina por inversión relevante, sus representantes legales y la Agencia de Programas de Ciudadanía por Inversión.",
+    "relevancia": "media",
+    "por_que": "Afecta a un grupo específico y un programa particular, aunque modifica requisitos de forma importante."
+   }
+  },
+  {
+   "id": "352424",
+   "rubro": "DECRETOS",
+   "organismo": "PODER EJECUTIVO",
+   "norma": "Decreto 1533/2026",
+   "sumario": "DECTO-2026-1533-APN-PTE - Disposiciones.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352424/20261229",
+   "summary": {
+    "tema": "Educación",
+    "tipo": "Modificación de regulación",
+    "resumen": "Se extiende hasta el 31 de diciembre de 2027 el beneficio que deja a los colegios privados incorporados a la enseñanza oficial sin el aumento de contribuciones patronales previsto por la Ley 27.541. La medida empieza a regir el 1 de enero de 2027 y prorroga el plazo que venía vigente hasta fin de 2026.",
+    "afecta_a": "Establecimientos educativos de gestión privada incorporados a la enseñanza oficial (Leyes 13.047 y 24.049), sus empleadores y familias que pagan aranceles.",
+    "relevancia": "media",
+    "por_que": "Afecta a un sector específico de la educación privada y sus costos laborales, aunque con impacto indirecto en aranceles y presupuestos provinciales."
+   }
+  },
+  {
+   "id": "352425",
+   "rubro": "DECRETOS",
+   "organismo": "PODER EJECUTIVO",
+   "norma": "Decreto 1546/2026",
+   "sumario": "DECTO-2026-1546-APN-PTE - Disposiciones.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352425/20261229",
+   "summary": {
+    "tema": "Comercio e industria",
+    "tipo": "Modificación de regulación",
+    "resumen": "Prorroga por dos años, desde el 1° de enero de 2027, la Unidad Ejecutora que administra la Ventanilla Única de Comercio Exterior Argentino (VUCEA), y la pasa a depender de la Secretaría de Coordinación de Producción del Ministerio de Economía. También obliga a los organismos públicos a tramitar por VUCEA los permisos de operaciones aduaneras.",
+    "afecta_a": "Importadores, exportadores, despachantes de aduana y organismos públicos que intervienen en operaciones de comercio exterior",
+    "relevancia": "media",
+    "por_que": "Afecta de forma directa a quienes hacen trámites de comercio exterior, aunque es un cambio administrativo y de organización sin nuevas obligaciones generales para la población."
+   }
+  },
+  {
+   "id": "352426",
+   "rubro": "DECRETOS",
+   "organismo": "AGENCIA DE PROGRAMAS DE CIUDADANÍA POR INVERSIÓN",
+   "norma": "Decreto 1532/2026",
+   "sumario": "DECTO-2026-1532-APN-PTE - Apruébase estructura organizativa.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352426/20261229",
+   "summary": {
+    "tema": "Organización del Estado",
+    "tipo": "Otro",
+    "resumen": "Aprueba la estructura organizativa de primer y segundo nivel de la Agencia de Programas de Ciudadanía por Inversión, que funciona en el ámbito del Ministerio de Economía, y la incorpora al Nomenclador de Funciones Ejecutivas del convenio del SINEP. Rige desde el día de su dictado. Los anexos con el organigrama, las responsabilidades y los cargos no están en el texto publicado, así que no se detalla su contenido.",
+    "afecta_a": "Personal de la Agencia de Programas de Ciudadanía por Inversión y, de forma indirecta, quienes tramitan con ese organismo",
+    "relevancia": "baja",
+    "por_que": "Es una norma de organización interna del organismo que no cambia derechos, obligaciones ni costos para la población en general."
+   }
+  },
+  {
+   "id": "352427",
+   "rubro": "DECRETOS",
+   "organismo": "DIRECCIÓN NACIONAL DE MIGRACIONES",
+   "norma": "Decreto 1547/2026",
+   "sumario": "DECTO-2026-1547-APN-PTE - Decreto Nº 584/2024. Modificación.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352427/20261229",
+   "summary": {
+    "tema": "Otros",
+    "tipo": "Modificación de regulación",
+    "resumen": "Reemplaza el cuadro de tasas que cobra la Dirección Nacional de Migraciones por sus trámites y servicios, fija en USD 200 la tasa de la Autorización de Viaje Electrónica (AVE) para turistas, académicos y visitas especiales y en USD 150 para tripulantes del transporte internacional, y elimina el recargo diferencial del transporte marítimo y fluvial. Rige desde el día siguiente a su publicación en el Boletín Oficial.",
+    "afecta_a": "Turistas y extranjeros que ingresan al país, personas que tramitan residencias o permisos migratorios, tripulantes y empresas de transporte internacional marítimo, fluvial, aéreo y terrestre",
+    "relevancia": "alta",
+    "por_que": "Cambia montos de tasas que pagan muchas personas y empresas, incluida la AVE para turistas, y unifica el esquema para el transporte marítimo y fluvial."
+   }
+  },
+  {
+   "id": "352428",
+   "rubro": "DECRETOS",
+   "organismo": "PROGRAMA “PUENTE AL EMPLEO”",
+   "norma": "Decreto 1545/2026",
+   "sumario": "DECTO-2026-1545-APN-PTE - Decreto Nº 551/2022. Extiéndese aplicación.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352428/20261229",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Modificación de regulación",
+    "resumen": "Extiende hasta el 31 de diciembre de 2027 el Programa \"Puente al Empleo\", para las relaciones laborales que empiecen desde el 1 de enero de 2027. Las empresas privadas que contraten nuevos trabajadores que vienen de programas sociales, educativos o de empleo mantienen los beneficios previstos en el decreto original: reducción del 100% de las contribuciones patronales y la posibilidad de imputar la asignación del programa a cuenta de la remuneración, por 12 meses desde el inicio del vínculo. El texto no detalla esos beneficios, que remiten al Decreto 551/2022.",
+    "afecta_a": "Empleadores del sector privado que contraten nuevos trabajadores provenientes de programas sociales, educativos o de empleo, y personas en situación de vulnerabilidad social y económica que buscan su primer empleo registrado.",
+    "relevancia": "media",
+    "por_que": "Es una prórroga de un programa de incentivo laboral focalizado, con compensación del Tesoro, que alcanza a un sector específico y no cambia derechos generales."
+   }
+  },
+  {
+   "id": "352429",
+   "rubro": "DECRETOS",
+   "organismo": "SECTOR PÚBLICO NACIONAL",
+   "norma": "Decreto 1540/2026",
+   "sumario": "DECTO-2026-1540-APN-PTE - Decreto N° 934/2025. Modificación.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352429/20261229",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Modificación de regulación",
+    "resumen": "Modifica el Decreto 934/2025 que limita las altas de personal en el Sector Público Nacional: ahora, por cada alta se deben informar dos bajas (sin contar retiros voluntarios ni desvinculaciones por acuerdo de partes). Además, quien haya cobrado una indemnización o gratificación por su cese y vuelva al Estado dentro de los 12 meses necesita conformidad previa de la Secretaría de Transformación del Estado y Función Pública, y los convenios de retiro por mutuo acuerdo con compensación extraordinaria deberán incluir un compromiso de no reingresar al Sector Público Nacional por al menos 5 años, aplicable a convenios firmados desde la entrada en vigencia.",
+    "afecta_a": "Jurisdicciones y entidades del Sector Público Nacional, personas que se desvinculan con indemnización o retiro voluntario y quienes buscan reingresar al Estado nacional",
+    "relevancia": "media",
+    "por_que": "Afecta la contratación de personal en el Estado nacional y las condiciones de retiros voluntarios, pero está acotada a la administración pública nacional y no a la población en general."
+   }
+  },
+  {
+   "id": "352430",
+   "rubro": "DECRETOS",
+   "organismo": "SUBSIDIOS ENERGÉTICOS FOCALIZADOS",
+   "norma": "Decreto 1541/2026",
+   "sumario": "DECTO-2026-1541-APN-PTE - Disposiciones.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352430/20261229",
+   "summary": {
+    "tema": "Ambiente y energía",
+    "tipo": "Nueva regulación",
+    "resumen": "El Gobierno habilita para todo 2027 una bonificación adicional extraordinaria de hasta el 25% sobre los consumos base de los hogares beneficiarios de los subsidios energéticos focalizados (SEF) en electricidad, gas natural y gas propano por redes. La Secretaría de Energía decidirá en cada caso el porcentaje, qué servicios alcanza y por cuánto tiempo, siempre dentro de ese tope.",
+    "afecta_a": "hogares beneficiarios del régimen de subsidios energéticos focalizados (SEF) que usan electricidad, gas natural o gas propano por redes; distribuidoras; usuarios sin fines de lucro (clubes de barrio, entidades de bien público) y electrodependientes",
+    "relevancia": "alta",
+    "por_que": "Afecta las facturas de energía de un amplio grupo de hogares durante todo 2027 y autoriza gasto público adicional, aunque el porcentaje concreto todavía no está definido."
+   }
+  },
+  {
+   "id": "352431",
+   "rubro": "DECRETOS",
+   "organismo": "ENTE EJECUTIVO PRESA EMBALSE “CASA DE PIEDRA”",
+   "norma": "Decreto 1543/2026",
+   "sumario": "DECTO-2026-1543-APN-PTE - Designaciones.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352431/20261229",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se acepta la renuncia de Martín Matzkin como representante titular del Estado Nacional ante el Ente Ejecutivo de la Presa Embalse Casa de Piedra, con efecto desde el 23 de junio de 2026. Desde el 1° de octubre de 2026 pasa a ocupar ese cargo Antonio Aimar Fratamico, y desde el 1° de noviembre de 2026 Federico López Lavoine queda como representante alterno, ambos ad honorem.",
+    "afecta_a": "Representantes del Estado Nacional ante el Ente Ejecutivo Presa Embalse Casa de Piedra",
+    "relevancia": "baja",
+    "por_que": "Es una designación y renuncia de cargos internos sin impacto directo en la población general."
+   }
+  },
+  {
+   "id": "352432",
+   "rubro": "DECRETOS",
+   "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+   "norma": "Decreto 1534/2026",
+   "sumario": "DECTO-2026-1534-APN-PTE - Prorrógase intervención.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352432/20261229",
+   "summary": {
+    "tema": "Organización del Estado",
+    "tipo": "Designación o renuncia",
+    "resumen": "Prorroga por un año, desde el 5 de enero de 2027, la intervención del Ente Nacional de Comunicaciones (ENACOM) y la designación de Andrés Michelazzo como su interventor, con rango de Secretario. El interventor ejerce las facultades del Directorio del ente y lo representa legalmente.",
+    "afecta_a": "ENACOM, empresas de telecomunicaciones y medios audiovisuales regulados por el organismo, y usuarios de esos servicios",
+    "relevancia": "media",
+    "por_que": "Es una continuidad administrativa de la intervención de un regulador sectorial, sin cambios directos en derechos o precios para la población general."
+   }
+  },
+  {
+   "id": "352433",
+   "rubro": "DECRETOS",
+   "organismo": "SECRETARÍA DE CULTURA",
+   "norma": "Decreto 1542/2026",
+   "sumario": "DECTO-2026-1542-APN-PTE - Transfiérese agente.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352433/20261229",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Un decreto transfiere a la agente Marina Celeste Gayo, con su cargo y nivel escalafonario, de la planta permanente del Instituto Nacional del Teatro a la planta permanente de la Secretaría de Cultura de la Presidencia, desde la fecha del decreto. Mantiene su nivel, grado y tramo, y el gasto sale por ahora del presupuesto del Instituto Nacional del Teatro.",
+    "afecta_a": "La agente Marina Celeste Gayo y personal de la Secretaría de Cultura y del Instituto Nacional del Teatro",
+    "relevancia": "baja",
+    "por_que": "Es un movimiento de personal individual que no cambia derechos ni obligaciones de la población en general."
+   }
+  },
+  {
+   "id": "352434",
+   "rubro": "DECRETOS",
+   "organismo": "ACUERDOS",
+   "norma": "Decreto 1548/2026",
+   "sumario": "DECTO-2026-1548-APN-PTE - Aprobación.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352434/20261229",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Presupuesto o fondos",
+    "resumen": "Aprueba un acuerdo modificatorio con el BID que redirige íntegramente el préstamo de USD 200 millones, originalmente para el Programa Federal de Transporte de Energía Eléctrica, a otorgar garantías para proyectos de transmisión eléctrica estratégica. También aprueba un contrato por el que el Estado argentino contragarantiza hasta USD 200 millones ante el BID, y autoriza al Ministro de Economía y al Secretario de Finanzas a firmarlos. El texto no incluye los anexos con los modelos completos, que se publican en la web del Boletín Oficial.",
+    "afecta_a": "Empresas y proyectos de transmisión eléctrica, Secretaría de Energía y Ministerio de Economía como organismos ejecutores, usuarios del servicio eléctrico a largo plazo",
+    "relevancia": "media",
+    "por_que": "Es una operación de financiamiento internacional de USD 200 millones que afecta al sector eléctrico, pero no cambia derechos ni precios de la población en general y es una garantía contingente más que un gasto directo."
+   }
+  },
+  {
+   "id": "352435",
+   "rubro": "DECRETOS",
+   "organismo": "ACUERDOS",
+   "norma": "Decreto 1550/2026",
+   "sumario": "DECTO-2026-1550-APN-PTE - Aprobación.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352435/20261229",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Presupuesto o fondos",
+    "resumen": "El Gobierno nacional aprueba un modelo de acuerdo con el BID para una línea de crédito de hasta USD 1.000 millones, y un préstamo de hasta USD 150 millones para mejorar el agua potable, el saneamiento y el tratamiento de aguas residuales en Mendoza. La Nación garantiza la deuda y Mendoza se compromete a pagarla, autorizando que se descuente de su coparticipación si no paga. El texto no incluye los anexos, así que no se ven las condiciones detalladas de los contratos.",
+    "afecta_a": "Gobierno de la provincia de Mendoza, usuarios de agua potable y saneamiento de Mendoza y las finanzas públicas nacionales y provinciales",
+    "relevancia": "media",
+    "por_que": "Es un financiamiento grande, pero su impacto directo recae sobre un programa de una provincia y sobre su coparticipación, no sobre toda la población."
+   }
+  },
+  {
+   "id": "352436",
+   "rubro": "DECRETOS",
+   "organismo": "CONTRATOS",
+   "norma": "Decreto 1535/2026",
+   "sumario": "DECTO-2026-1535-APN-PTE - Aprobación.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352436/20261229",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Licitación o contrato",
+    "resumen": "El Gobierno aprobó el modelo de contrato de un préstamo de hasta USD 250 millones con FONPLATA para apoyar el Régimen de Incentivo para Grandes Inversiones (RIGI). El Ministerio de Economía, a través de la Secretaría de Finanzas, queda como organismo ejecutor y se autoriza a firmar el contrato y sus modificaciones no sustanciales.",
+    "afecta_a": "Sector público nacional (Ministerio de Economía y Secretaría de Finanzas) y empresas que puedan acceder al RIGI en sectores estratégicos.",
+    "relevancia": "media",
+    "por_que": "Es un préstamo de monto importante con impacto en el financiamiento público, pero es una operación puntual que no cambia reglas generales para la población."
+   }
+  },
+  {
+   "id": "352437",
+   "rubro": "DECRETOS",
+   "organismo": "CONTRATOS",
+   "norma": "Decreto 1538/2026",
+   "sumario": "DECTO-2026-1538-APN-PTE - Aprobación.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352437/20261229",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Licitación o contrato",
+    "resumen": "Aprueba los modelos de un contrato de garantía entre la Nación y la CAF y de un contrato de contragarantía entre la Nación y la Provincia del Neuquén, vinculados a un préstamo de hasta USD 250 millones para mejorar la conectividad vial de la provincia. Si la provincia no paga a tiempo, la Nación podrá debitar fondos de la coparticipación federal; los anexos con el texto completo solo se publican en la web del Boletín Oficial.",
+    "afecta_a": "Provincia del Neuquén y sus habitantes, usuarios de la red vial provincial, y el Estado nacional por su rol de garante",
+    "relevancia": "media",
+    "por_que": "Es un préstamo grande con garantía nacional, pero su alcance recae sobre una provincia y un programa vial específico, no sobre toda la población."
+   }
+  },
+  {
+   "id": "352438",
+   "rubro": "DECRETOS",
+   "organismo": "CONTRATOS",
+   "norma": "Decreto 1536/2026",
+   "sumario": "DECTO-2026-1536-APN-PTE - Aprobación.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352438/20261229",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Presupuesto o fondos",
+    "resumen": "Aprueba los modelos de un contrato de garantía entre la Nación y la CAF, y de una contragarantía entre la Nación y la Provincia de Mendoza, para respaldar un préstamo de hasta USD 75 millones que la provincia recibe de la CAF para el programa EDUTEC de educación digital e infraestructura escolar. Si la provincia no paga a tiempo, la Nación puede debitar fondos de la coparticipación federal de impuestos por el monto adeudado.",
+    "afecta_a": "Gobierno de la Provincia de Mendoza, estudiantes y docentes de escuelas mendocinas (zonas urbanas, rurales y vulnerables), y las provincias en general por el mecanismo de débito de coparticipación.",
+    "relevancia": "media",
+    "por_que": "Es un financiamiento grande con garantía nacional y débito automático de coparticipación, pero su impacto directo se concentra en una provincia y en un programa educativo específico."
+   }
+  },
+  {
+   "id": "352439",
+   "rubro": "DECRETOS",
+   "organismo": "CONTRATOS",
+   "norma": "Decreto 1549/2026",
+   "sumario": "DECTO-2026-1549-APN-PTE - Aprobación.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352439/20261229",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Presupuesto o fondos",
+    "resumen": "El Gobierno nacional aprueba los modelos de dos contratos: uno por el que la Nación garantiza un préstamo de hasta USD 25 millones que la Provincia de Santa Fe toma con el OFID (fondo de la OPEP) para mitigar inundaciones y estabilizar las barrancas de la zona este de San Javier, y otro por el que la Provincia se compromete a pagar y autoriza a Nación a descontar de la coparticipación federal lo que no pague. Rige desde la publicación del decreto del 28/12/2026.",
+    "afecta_a": "Provincia de Santa Fe, vecinos de San Javier y el Estado nacional como garante",
+    "relevancia": "media",
+    "por_que": "Involucra una garantía del crédito público nacional por USD 25 millones, pero se limita a un proyecto provincial específico y no cambia derechos u obligaciones de la población en general."
+   }
+  },
+  {
+   "id": "352440",
+   "rubro": "DECRETOS",
+   "organismo": "CONTRATOS",
+   "norma": "Decreto 1537/2026",
+   "sumario": "DECTO-2026-1537-APN-PTE - Aprobación.",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352440/20261229",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Presupuesto o fondos",
+    "resumen": "El Gobierno nacional aprobó los modelos de un contrato de garantía con la CAF y de un contrato de contragarantía con la Provincia del Neuquén, que respaldan un préstamo de hasta USD 137.845.000 para el programa de desarrollo territorial de esa provincia (segunda etapa). Si la provincia no paga, la Nación puede debitar el monto adeudado de la coparticipación neuquina; el texto aclara que los anexos con las cláusulas no se transcriben y están disponibles en la web del Boletín Oficial.",
+    "afecta_a": "Gobierno de la Provincia del Neuquén, Nación como garante y, de forma indirecta, los habitantes de Neuquén por los fondos de coparticipación",
+    "relevancia": "media",
+    "por_que": "Es un préstamo grande para una provincia con garantía nacional y débito automático de coparticipación, pero alcanza a una jurisdicción puntual y no cambia reglas generales."
+   }
+  },
+  {
+   "id": "352441",
+   "rubro": "RESOLUCIONES",
+   "organismo": "ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
+   "norma": "Resolución 1111/2026",
+   "sumario": "RESFC-2026-1111-APN-DIRECTORIO#ENREGE",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352441/20261229",
+   "summary": {
+    "tema": "Ambiente y energía",
+    "tipo": "Modificación de regulación",
+    "resumen": "El Ente Regulador del Gas y la Electricidad aprobó cambios en el estatuto de TRANSPA S.A., la empresa que transporta electricidad por distribución troncal en la Patagonia Sur, para ampliar su objeto social a servicios técnicos no regulados y a la comercialización de capacidad de sus instalaciones y redes de fibra óptica. La empresa deberá mantener separadas sus actividades reguladas y no reguladas, sin trasladar costos a las tarifas, y necesitará autorización previa del Ente para ceder uso de instalaciones a terceros; la resolución no indica una fecha de inicio de vigencia distinta a su publicación.",
+    "afecta_a": "Usuarios del servicio de transporte eléctrico de la Región Patagonia Sur, accionistas de TRANSPA S.A. y empresas que contraten sus servicios técnicos o de capacidad de infraestructura",
+    "relevancia": "media",
+    "por_que": "Es una regulación sectorial que afecta a una concesionaria específica y a una región, aunque incluye garantías para que los usuarios no paguen los nuevos negocios."
+   }
+  },
+  {
+   "id": "352442",
+   "rubro": "RESOLUCIONES",
+   "organismo": "ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
+   "norma": "Resolución 1112/2026",
+   "sumario": "RESFC-2026-1112-APN-DIRECTORIO#ENREGE",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352442/20261229",
+   "summary": {
+    "tema": "Organización del Estado",
+    "tipo": "Nueva regulación",
+    "resumen": "El Ente Regulador del Gas y la Electricidad (ENReGE) establece un régimen propio de feria administrativa: durante las ferias judiciales de enero y julio no se cuentan los días hábiles para los plazos de sus trámites, aunque el organismo sigue funcionando. Deja sin efecto la resolución ENARGAS I-4091/16 y rige desde el día siguiente a su publicación.",
+    "afecta_a": "Empresas y usuarios que tramitan expedientes ante el ENReGE, incluidos los de los ex ENARGAS y ENRE, y el propio personal del organismo",
+    "relevancia": "baja",
+    "por_que": "Es una regla interna de plazos administrativos que afecta a quienes tienen trámites en el ente, sin cambiar derechos ni precios para la población en general."
+   }
+  },
+  {
+   "id": "352443",
+   "rubro": "RESOLUCIONES",
+   "organismo": "ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
+   "norma": "Resolución 1114/2026",
+   "sumario": "RESFC-2026-1114-APN-DIRECTORIO#ENREGE",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352443/20261229",
+   "summary": {
+    "tema": "Ambiente y energía",
+    "tipo": "Modificación de regulación",
+    "resumen": "El ENReGE actualiza los montos de las multas que puede aplicar el regulador del gas y la electricidad: para terceros no prestadores el mínimo sube a $163.550 y el máximo a $163.550.000, y para licenciatarias y subdistribuidoras el mínimo pasa a $218.705 y el máximo a $218.705.000, pudiendo llegar a $1.093.525.000 en casos de persistencia tras intimación o de grave repercusión social. Los nuevos montos rigen desde el 1° de enero de 2027 y se aplican a incumplimientos cometidos desde esa fecha.",
+    "afecta_a": "Licenciatarias de transporte y distribución de gas, subdistribuidoras, Redengas S.A. y terceros no prestadores del sector gas",
+    "relevancia": "media",
+    "por_que": "Afecta a un sector regulado específico con multas más altas, pero no cambia tarifas ni derechos de la población general."
+   }
+  },
+  {
+   "id": "352444",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO",
+   "norma": "Resolución 139/2026",
+   "sumario": "RESOL-2026-139-APN-MDYTE",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352444/20261229",
+   "summary": {
+    "tema": "Organización del Estado",
+    "tipo": "Designación o renuncia",
+    "resumen": "El Ministerio de Desregulación y Transformación del Estado aprobó las adhesiones de varios de sus agentes de planta permanente al Régimen de Retiro Voluntario (Decreto 1203/26) y les otorgó la gratificación de egreso, con cese de servicios a partir del 31 de diciembre de 2026. La lista de agentes está en un anexo que no se publicó en el texto.",
+    "afecta_a": "Agentes de planta permanente del Ministerio de Desregulación y Transformación del Estado que se adhirieron al retiro voluntario",
+    "relevancia": "baja",
+    "por_que": "Es un trámite de personal que alcanza a un grupo acotado de agentes de un solo ministerio."
+   }
+  },
+  {
+   "id": "352445",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO - SECRETARÍA DE TRANSFORMACIÓN DEL ESTADO Y FUNCIÓN PÚBLICA",
+   "norma": "Resolución 63/2026",
+   "sumario": "RESOL-2026-63-APN-STEYFP#MDYTE",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352445/20261229",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "La Secretaría de Transformación del Estado y Función Pública deja sin efecto el comité que evalúa la promoción de tramo en la temática de Derechos Humanos del Ministerio de Justicia, creado por una resolución de enero de 2025, y designa un nuevo comité con sus miembros y secretarios técnicos titulares y alternos. Los nombres están en un anexo que no aparece en el texto publicado, así que no se pueden identificar en esta nota.",
+    "afecta_a": "Integrantes del comité de acreditación de Derechos Humanos del Ministerio de Justicia y personal del Ministerio que busca promoción de tramo en esa temática",
+    "relevancia": "baja",
+    "por_que": "Es una recomposición interna de un comité por cambios de personal y estructura, sin efectos generales sobre derechos u obligaciones de la población."
+   }
+  },
+  {
+   "id": "352446",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO - SECRETARÍA DE TRANSFORMACIÓN DEL ESTADO Y FUNCIÓN PÚBLICA",
+   "norma": "Resolución 64/2026",
+   "sumario": "RESOL-2026-64-APN-STEYFP#MDYTE",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352446/20261229",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se deja sin efecto el comité que evalúa los ascensos de tramo del personal de Dirección Médica del INCUCAI, creado en 2019, y se designan nuevos integrantes y secretarios técnicos titular y alterno. Los nombres figuran en un anexo que no se publicó en el texto disponible.",
+    "afecta_a": "Personal de la Dirección Médica del INCUCAI que aspira a ascender de tramo escalafonario",
+    "relevancia": "baja",
+    "por_que": "Es una recomposición interna de un comité de acreditación por cambios de personal, sin efectos generales para la población."
+   }
+  },
+  {
+   "id": "352447",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA",
+   "norma": "Resolución 2251/2026",
+   "sumario": "RESOL-2026-2251-APN-MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352447/20261229",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "El Ministerio de Economía prorrogó por 180 días hábiles las designaciones transitorias de funcionarios de la Secretaría de Hacienda, y autorizó el pago del suplemento por función ejecutiva para esos cargos. Los nombres y cargos concretos están en un anexo que no se publicó en el texto consultado.",
+    "afecta_a": "Funcionarios designados transitoriamente en la Secretaría de Hacienda del Ministerio de Economía",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de designaciones internas de personal que no cambia derechos ni obligaciones de la población en general."
+   }
+  },
+  {
+   "id": "352448",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA",
+   "norma": "Resolución 2252/2026",
+   "sumario": "RESOL-2026-2252-APN-MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352448/20261229",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "El Ministerio de Economía designa de forma transitoria a varios funcionarios de la Administración Nacional de Aviación Civil (ANAC) en cargos vacantes y financiados, según los anexos I y II que no se incluyen en el texto publicado. Los nombramientos son con autorización excepcional porque los designados no cumplen todos los requisitos mínimos del decreto 2314/2009.",
+    "afecta_a": "Funcionarios designados en la ANAC y personal de esa administración",
+    "relevancia": "baja",
+    "por_que": "Son designaciones transitorias de personal dentro de un organismo, sin efectos generales para la población; además, los nombres y cargos están en anexos que no se publicaron en el texto."
+   }
+  },
+  {
+   "id": "352449",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA",
+   "norma": "Resolución 2254/2026",
+   "sumario": "RESOL-2026-2254-APN-MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352449/20261229",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se prorroga por 180 días hábiles, desde el 25 de noviembre de 2026, la designación transitoria de Milagros Tapia como Directora de Administración de Recursos Humanos en el Ministerio de Economía, con pago del suplemento por función ejecutiva nivel III. Es una prórroga de un cargo interno, sin cambios de políticas.",
+    "afecta_a": "Milagros Tapia y el personal del área de Recursos Humanos del Ministerio de Economía",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de designación de un cargo administrativo interno que no afecta a la población en general."
+   }
+  },
+  {
+   "id": "352450",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA",
+   "norma": "Resolución 2259/2026",
+   "sumario": "RESOL-2026-2259-APN-MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352450/20261229",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "El Ministerio de Economía designó de forma transitoria a varios funcionarios de la ANAC (Administración Nacional de Aviación Civil) en cargos vacantes y financiados, según los anexos I y II que no se ven en el texto publicado. Algunos designados no cumplen todos los requisitos mínimos del decreto 2314/2009, por lo que la designación se hace con autorización excepcional.",
+    "afecta_a": "Personal de planta de la ANAC y los funcionarios designados en esos cargos",
+    "relevancia": "baja",
+    "por_que": "Es una designación transitoria de personal dentro de un organismo, sin efectos generales sobre la población."
+   }
+  },
+  {
+   "id": "352451",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA",
+   "norma": "Resolución 2261/2026",
+   "sumario": "RESOL-2026-2261-APN-MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352451/20261229",
+   "summary": {
+    "tema": "Transporte e infraestructura",
+    "tipo": "Nueva regulación",
+    "resumen": "El Ministerio de Economía incorporó al derecho argentino el Séptimo Protocolo Adicional al Acuerdo de Transporte Internacional Terrestre (ATIT), que reemplaza el anexo II sobre aspectos migratorios del transporte terrestre entre países de la ALADI. El protocolo entra en vigor 30 días después de que la ALADI confirme que todos los países cumplieron sus trámites internos; el texto completo está en el anexo publicado en la web del Boletín Oficial, que no fue incluido en el texto recibido.",
+    "afecta_a": "Transportistas internacionales de cargas y pasajeros que cruzan fronteras con los países del acuerdo (Bolivia, Brasil, Chile, Paraguay, Perú y Uruguay), y la Dirección Nacional de Migraciones.",
+    "relevancia": "media",
+    "por_que": "Afecta a un sector específico (transporte terrestre internacional) con impacto en los trámites migratorios de quienes viajan o transportan mercadería entre países de la región, pero no alcanza a la población en general."
+   }
+  },
+  {
+   "id": "352452",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA",
+   "norma": "Resolución 2263/2026",
+   "sumario": "RESOL-2026-2263-APN-MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352452/20261229",
+   "summary": {
+    "tema": "Salud",
+    "tipo": "Presupuesto o fondos",
+    "resumen": "Aprueba el Plan de Acción y el Presupuesto 2026 de la Obra Social de las Fuerzas Federales de Seguridad (OSFFESEG). Estima ingresos corrientes por unos $204.720 millones y gastos corrientes por unos $167.635 millones, con un ahorro de unos $37.085 millones, y gastos de capital por $175 millones. El detalle completo está en anexos que no aparecen en el texto publicado, así que las cifras por rubro no se pueden verificar desde esta nota.",
+    "afecta_a": "Afiliados y beneficiarios de la obra social de las fuerzas federales de seguridad, y la propia OSFFESEG",
+    "relevancia": "media",
+    "por_que": "Es un presupuesto importante, pero acotado a una obra social que atiende a un grupo específico de personas, no a la población en general."
+   }
+  },
+  {
+   "id": "352453",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA",
+   "norma": "Resolución 2274/2026",
+   "sumario": "RESOL-2026-2274-APN-MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+   "summary": {
+    "tema": "Otros",
+    "tipo": "Nueva regulación",
+    "resumen": "Define qué se considera inversión relevante para pedir la ciudadanía argentina por inversión: un aporte no reembolsable de USD 500.000 al Tesoro Nacional, o la compra de un título de deuda en dólares de USD 1.000.000 a 7 años y tasa 0%. Si el solicitante integra un grupo familiar (cónyuges e hijos menores o solteros de hasta 24 años), el aporte baja según el tamaño del grupo, hasta USD 115.000 para siete o más personas. Rige desde el día siguiente a su publicación en el Boletín Oficial.",
+    "afecta_a": "Extranjeros que quieran obtener la ciudadanía argentina por inversión, y sus grupos familiares; también la Agencia de Programas de Ciudadanía por Inversión y la Dirección Nacional de Migraciones.",
+    "relevancia": "alta",
+    "por_que": "Crea un nuevo régimen con montos de inversión elegibles que cambian la forma de acceder a la ciudadanía, con importes elevados y reglas propias para familias."
+   }
+  },
+  {
+   "id": "352454",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE ECONOMÍA - SECRETARÍA DE ENERGÍA",
+   "norma": "Resolución 365/2026",
+   "sumario": "RESOL-2026-365-APN-SE#MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352454/20261229",
+   "summary": {
+    "tema": "Ambiente y energía",
+    "tipo": "Presupuesto o fondos",
+    "resumen": "La Secretaría de Energía aprobó un tope de USD 1.617.309.852 (sin IVA) para la tarifa y la remuneración máximas de la obra de transmisión eléctrica en alta tensión \"AMBA I\", que se pagaría con una tarifa a los usuarios del transporte eléctrico del MEM beneficiarios de la obra. El monto corrige el cálculo previo del ENReGE (que era USD 1.666.783.563) por un error en la tasa de descuento mensual, y rige desde la publicación en el Boletín Oficial.",
+    "afecta_a": "Usuarios del transporte de energía eléctrica del Mercado Eléctrico Mayorista beneficiarios de la obra AMBA I, empresas oferentes de la licitación, CAMMESA, TRANSENER, TRANSBA, EDENOR y EDESUR",
+    "relevancia": "media",
+    "por_que": "Fija el tope de remuneración de una obra estructural de transmisión para el AMBA, con impacto en tarifas de un sector específico, pero no afecta directamente a la población general."
+   }
+  },
+  {
+   "id": "352455",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE SALUD",
+   "norma": "Resolución 1949/2026",
+   "sumario": "RESOL-2026-1949-APN-MS",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352455/20261229",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Dispone la baja, a partir del 31 de diciembre de 2026, de una agente de planta permanente del Ministerio de Salud (Unidad Sanitaria Mendoza) por haber adherido al Régimen de Retiro Voluntario del Decreto 1203/2026, y reconoce su derecho a cobrar la gratificación extraordinaria de egreso y adicionales, previa conformidad de Auditoría Interna.",
+    "afecta_a": "Susana Leonor Perrota, agente de planta permanente del Ministerio de Salud en Mendoza, y el personal que pueda adherir al régimen de retiro voluntario.",
+    "relevancia": "baja",
+    "por_que": "Es un acto individual de baja de una sola agente, aunque el régimen de retiro voluntario en el que se enmarca tiene alcance más amplio."
+   }
+  },
+  {
+   "id": "352456",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE SEGURIDAD NACIONAL",
+   "norma": "Resolución 1331/2026",
+   "sumario": "RESOL-2026-1331-APN-MSG",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352456/20261229",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Asigna con carácter transitorio, desde el 15 de junio de 2026, la función de Directora de Presupuesto de la Dirección General de Administración del Ministerio de Seguridad Nacional a Mónica Liliana Rodríguez, agente de planta permanente de la jurisdicción. La asignación puede durar hasta tres años o hasta que se cubra el cargo por concurso, y el gasto sale del presupuesto de la jurisdicción 41.",
+    "afecta_a": "Mónica Liliana Rodríguez y el personal de la Dirección General de Administración del Ministerio de Seguridad Nacional",
+    "relevancia": "baja",
+    "por_que": "Es una designación interna de un cargo puntual dentro de un ministerio, sin efectos para la población en general."
+   }
+  },
+  {
+   "id": "352457",
+   "rubro": "RESOLUCIONES",
+   "organismo": "MINISTERIO DE SEGURIDAD NACIONAL",
+   "norma": "Resolución 1337/2026",
+   "sumario": "RESOL-2026-1337-APN-MSG",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352457/20261229",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "El Ministerio de Seguridad Nacional promueve al grado inmediato superior a varios Oficiales de la Gendarmería Nacional con efecto al 31 de diciembre de 2026 o a otras fechas indicadas en los anexos, y dispone el alta efectiva de oficiales subalternos que estaban en comisión. Los nombres y fechas específicas están en anexos que no se publicaron en este texto, así que no se puede detallar quién es.",
+    "afecta_a": "Personal Superior y oficiales subalternos de la Gendarmería Nacional Argentina",
+    "relevancia": "baja",
+    "por_que": "Son ascensos y altas internas de personal uniformado que afectan a un grupo acotado de agentes, sin cambios para la población general."
+   }
+  },
+  {
+   "id": "352458",
+   "rubro": "RESOLUCIONES",
+   "organismo": "ORGANISMO REGULADOR DEL SISTEMA NACIONAL DE AEROPUERTOS",
+   "norma": "Resolución 93/2026",
+   "sumario": "RESOL-2026-93-APN-ORSNA#MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352458/20261229",
+   "summary": {
+    "tema": "Transporte e infraestructura",
+    "tipo": "Modificación de regulación",
+    "resumen": "El ORSNA deja sin efecto su Resolución 51/26 y aprueba un nuevo cuadro tarifario para el Aeropuerto Malvinas Argentinas de Ushuaia, que sube la Tasa de Uso Aerostación de cabotaje a $21.164. La tasa se aplica a los billetes emitidos desde 30 días después de la publicación en el Boletín Oficial, y el anexo con el cuadro completo no figura en el texto publicado.",
+    "afecta_a": "Pasajeros de vuelos de cabotaje que salen desde el Aeropuerto de Ushuaia y la concesionaria London Supply S.A.C.I.F.I.",
+    "relevancia": "media",
+    "por_que": "Encarece un cargo puntual en un solo aeropuerto, por lo que alcanza a un público regional y no a toda la población."
+   }
+  },
+  {
+   "id": "352459",
+   "rubro": "RESOLUCIONES",
+   "organismo": "REGISTRO NACIONAL DE ARMAS",
+   "norma": "Resolución 92/2026",
+   "sumario": "RESOL-2026-92-APN-RENAR#MSG",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352459/20261229",
+   "summary": {
+    "tema": "Otros",
+    "tipo": "Licitación o contrato",
+    "resumen": "El Registro Nacional de Armas autoriza la destrucción de 990 chalecos antibalas (Materiales de Usos Especiales) registrados a nombre de la Policía de la Provincia de Santa Fe, que serán destruidos por la empresa Tecnología Antibalas S.A. en Cañuelas, y ordena darlos de baja del registro. La norma no dice cuándo se hará la destrucción; esa fecha queda a disposición del organismo.",
+    "afecta_a": "Policía de la Provincia de Santa Fe y la empresa Tecnología Antibalas S.A.",
+    "relevancia": "baja",
+    "por_que": "Es un trámite administrativo puntual sobre un lote determinado de equipamiento policial, sin efectos generales para la población."
+   }
+  },
+  {
+   "id": "352460",
+   "rubro": "RESOLUCIONES",
+   "organismo": "REGISTRO NACIONAL DE ARMAS",
+   "norma": "Resolución 93/2026",
+   "sumario": "RESOL-2026-93-APN-RENAR#MSG",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352460/20261229",
+   "summary": {
+    "tema": "Seguridad y defensa",
+    "tipo": "Trámite administrativo",
+    "resumen": "El Registro Nacional de Armas autoriza la destrucción de 976 chalecos antibalas (materiales de uso especial) que pertenecen a la Policía de la Provincia de Santa Fe, a cargo de la empresa Tecnología Antibalas SA en Cañuelas, y da de baja esos materiales del registro. La norma no es de alcance general y no indica otras disposiciones de fondo.",
+    "afecta_a": "Policía de la Provincia de Santa Fe y la empresa Tecnología Antibalas SA",
+    "relevancia": "baja",
+    "por_que": "Es un trámite administrativo puntual sobre un lote concreto de chalecos, sin efectos para la población en general."
+   }
+  },
+  {
+   "id": "352461",
+   "rubro": "RESOLUCIONES",
+   "organismo": "REGISTRO NACIONAL DE ARMAS",
+   "norma": "Resolución 94/2026",
+   "sumario": "RESOL-2026-94-APN-RENAR#MSG",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352461/20261229",
+   "summary": {
+    "tema": "Seguridad y defensa",
+    "tipo": "Trámite administrativo",
+    "resumen": "El Registro Nacional de Armas autorizó la destrucción de 993 chalecos antibalas registrados a nombre de la Policía de la Provincia de Santa Fe, que serán destruidos por la empresa Tecnología Antibalas SA en Cañuelas, con control de personal del organismo. Es parte de un plan por lotes de 11.122 chalecos, y el texto aclara que la lista detallada está en un anexo que no se publicó en el Boletín.",
+    "afecta_a": "Policía de la Provincia de Santa Fe y la empresa Tecnología Antibalas SA",
+    "relevancia": "baja",
+    "por_que": "Es un trámite puntual de destrucción de material de una fuerza provincial, sin efectos generales sobre la población."
+   }
+  },
+  {
+   "id": "352462",
+   "rubro": "RESOLUCIONES",
+   "organismo": "REGISTRO NACIONAL DE ARMAS",
+   "norma": "Resolución 95/2026",
+   "sumario": "RESOL-2026-95-APN-RENAR#MSG",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352462/20261229",
+   "summary": {
+    "tema": "Seguridad y defensa",
+    "tipo": "Trámite administrativo",
+    "resumen": "El Registro Nacional de Armas autoriza la destrucción de 999 chalecos antibalas (material de uso especial) que estaban registrados a nombre de la Policía de la Provincia de Santa Fe, y da de baja esos registros. La destrucción la hará la empresa Tecnología Antibalas S.A. en Cañuelas, con control de personal del Registro. El texto publicado no incluye el listado de anexos, así que no se puede verificar la individualización de cada chaleco.",
+    "afecta_a": "Policía de la Provincia de Santa Fe y la empresa Tecnología Antibalas S.A.",
+    "relevancia": "baja",
+    "por_que": "Es un trámite administrativo puntual de destrucción de material de una fuerza provincial, sin efectos para la población en general."
+   }
+  },
+  {
+   "id": "352463",
+   "rubro": "RESOLUCIONES",
+   "organismo": "REGISTRO NACIONAL DE ARMAS",
+   "norma": "Resolución 96/2026",
+   "sumario": "RESOL-2026-96-APN-RENAR#MSG",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352463/20261229",
+   "summary": {
+    "tema": "Seguridad y defensa",
+    "tipo": "Trámite administrativo",
+    "resumen": "El Registro Nacional de Armas autoriza la destrucción de 921 chalecos antibalas (Materiales de Usos Especiales) registrados a nombre de la Policía de la Provincia de Santa Fe, que serán destruidos por la empresa Tecnología Antibalas SA en Cañuelas, y da de baja esos registros. La norma no detalla fechas de destrucción, que quedan a disposición del organismo, y el anexo con el listado no está incluido en el texto publicado.",
+    "afecta_a": "Policía de la Provincia de Santa Fe y la empresa Tecnología Antibalas SA",
+    "relevancia": "baja",
+    "por_que": "Es un trámite administrativo puntual de destrucción de un lote específico de equipamiento policial, sin efectos generales para la población."
+   }
+  },
+  {
+   "id": "352464",
+   "rubro": "RESOLUCIONES",
+   "organismo": "REGISTRO NACIONAL DE ARMAS",
+   "norma": "Resolución 97/2026",
+   "sumario": "RESOL-2026-97-APN-RENAR#MSG",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352464/20261229",
+   "summary": {
+    "tema": "Seguridad y defensa",
+    "tipo": "Trámite administrativo",
+    "resumen": "El Registro Nacional de Armas autorizó la destrucción de 1.000 chalecos antibalas de la Policía de la Provincia de Santa Fe (segundo lote), que serán destruidos por la empresa Tecnología Antibalas S.A. en Cañuelas, con control del propio organismo. Se da de baja su registro; el texto aclara que hay 6 materiales con una situación registral que no coincide con lo informado por la Policía y el anexo con el detalle no se publica en el texto disponible.",
+    "afecta_a": "Policía de la Provincia de Santa Fe y la empresa Tecnología Antibalas S.A.",
+    "relevancia": "baja",
+    "por_que": "Es un trámite administrativo puntual sobre material policial dado de baja, sin efectos para la población en general."
+   }
+  },
+  {
+   "id": "352465",
+   "rubro": "RESOLUCIONES",
+   "organismo": "REGISTRO NACIONAL DE ARMAS",
+   "norma": "Resolución 98/2026",
+   "sumario": "RESOL-2026-98-APN-RENAR#MSG",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352465/20261229",
+   "summary": {
+    "tema": "Seguridad y defensa",
+    "tipo": "Trámite administrativo",
+    "resumen": "El Registro Nacional de Armas autoriza la destrucción de 978 chalecos antibalásticos (materiales de usos especiales) registrados a nombre de la Policía de Santa Fe, que serán trasladados y destruidos por la empresa Tecnología Antibalas SA en Cañuelas, bajo control de un funcionario del organismo. La norma también ordena dar de baja esos materiales en el registro.",
+    "afecta_a": "Policía de la Provincia de Santa Fe y la empresa Tecnología Antibalas SA",
+    "relevancia": "baja",
+    "por_que": "Es un trámite administrativo puntual sobre un lote específico de equipamiento policial, sin efectos generales sobre la población."
+   }
+  },
+  {
+   "id": "352466",
+   "rubro": "RESOLUCIONES",
+   "organismo": "REGISTRO NACIONAL DE TRABAJADORES RURALES Y EMPLEADORES",
+   "norma": "Resolución 116/2026",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352466/20261229",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Modificación de regulación",
+    "resumen": "El RENATRE derogó las resoluciones 63/2019 y 6/2022 y aprobó cuatro nuevos modelos de certificados de deuda por aportes, multas, contribuciones determinadas de oficio y convenios de pago caídos del sector rural. Los modelos están en los anexos I a IV, que no se publicaron en el texto y solo se pueden consultar en la web del Boletín Oficial.",
+    "afecta_a": "Empleadores rurales y trabajadores rurales deudores de aportes y contribuciones al RENATRE, y el personal que emite estos certificados",
+    "relevancia": "baja",
+    "por_que": "Es un cambio de formularios administrativos de cobro, sin modificar alícuotas ni derechos, aunque los anexos no se incluyeron en el texto publicado."
+   }
+  },
+  {
+   "id": "352467",
+   "rubro": "RESOLUCIONES",
+   "organismo": "SECRETARÍA DE COMUNICACIÓN Y MEDIOS",
+   "norma": "Resolución 146/2026",
+   "sumario": "RESOL-2026-146-APN-SCYM",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352467/20261229",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Modificación de regulación",
+    "resumen": "Se extiende hasta el 31 de diciembre de 2027 la suspensión de las campañas institucionales de publicidad y comunicación pagas de la Administración Central, que venía renovándose desde el Decreto 89/2023. Siguen exceptuadas la publicidad que sea obligatoria por ley y las campañas por fuerza mayor o necesidades comunicacionales puntuales y justificadas. La medida entra en vigencia al publicarse en el Boletín Oficial.",
+    "afecta_a": "Agencias de publicidad, medios de comunicación que cobran por pauta oficial y el personal de las áreas de comunicación de la Administración Central",
+    "relevancia": "media",
+    "por_que": "Afecta a un sector específico (publicidad y medios) y al gasto público en comunicación, pero no cambia derechos ni obligaciones de la población en general."
+   }
+  },
+  {
+   "id": "352468",
+   "rubro": "RESOLUCIONES",
+   "organismo": "SECRETARÍA DE CULTURA",
+   "norma": "Resolución 1380/2026",
+   "sumario": "RESOL-2026-1380-APN-SC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352468/20261229",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se prorroga por 180 días hábiles, desde el 21 de diciembre de 2026, la designación transitoria de Juan Ignacio Muñoz como Director del Museo Regional de Pintura \"José A. Terry\" dependiente de la Secretaría de Cultura. El cargo deberá cubrirse por concurso dentro de ese mismo plazo.",
+    "afecta_a": "Juan Ignacio Muñoz y el personal del Museo Regional de Pintura \"José A. Terry\"",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de designación transitoria en un cargo puntual, sin efectos para la población en general."
+   }
+  },
+  {
+   "id": "352469",
+   "rubro": "RESOLUCIONES",
+   "organismo": "SINDICATURA GENERAL DE LA NACIÓN",
+   "norma": "Resolución 424/2026",
+   "sumario": "RESOL-2026-424-APN-SIGEN",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352469/20261229",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Trámite administrativo",
+    "resumen": "La SIGEN fija cómo tienen que intervenir las Unidades de Auditoría Interna en las liquidaciones de la gratificación de egreso y las sumas adicionales del retiro voluntario (Decreto 1203/2026): solo verifican que las cifras estén bien calculadas, y lo hacen con un informe modelo que está en un anexo. En el caso del personal civil de las Fuerzas Armadas, esa revisión la hacen las Inspectorías Generales de cada Fuerza. El anexo con el modelo de informe no se publicó en el Boletín Oficial, solo en la web del BORA, así que el texto acá no lo incluye.",
+    "afecta_a": "Personal de la administración pública nacional centralizada que se adhiera al retiro voluntario, personal civil de las Fuerzas Armadas que se adhiera, y las Unidades de Auditoría Interna y Inspectorías Generales que hacen la verificación.",
+    "relevancia": "baja",
+    "por_que": "Es un procedimiento interno de control sobre un régimen ya aprobado, que solo define quién verifica las cuentas y con qué formato."
+   }
+  },
+  {
+   "id": "352470",
+   "rubro": "RESOLUCIONES",
+   "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+   "norma": "Resolución 457/2026",
+   "sumario": "RESOL-2026-457-APN-INASE#MEC",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352470/20261229",
+   "summary": {
+    "tema": "Agro",
+    "tipo": "Designación o renuncia",
+    "resumen": "El Instituto Nacional de Semillas inscribe en los registros oficiales de cultivares y de propiedad de cultivares la creación fitogenética de festuca alta denominada REAL INTA, solicitada por el INTA, y ordena expedir el título de propiedad correspondiente.",
+    "afecta_a": "INTA y productores agropecuarios que usen o comercialicen semillas de festuca alta",
+    "relevancia": "baja",
+    "por_que": "Es una inscripción administrativa de una variedad vegetal puntual, sin cambios generales de reglas ni impacto amplio en la población."
+   }
+  },
+  {
+   "id": "352471",
+   "rubro": "DISPOSICIONES",
+   "organismo": "AGENCIA DE ADMINISTRACIÓN DE BIENES DEL ESTADO - DIRECCIÓN GENERAL DE ADMINISTRACIÓN",
+   "norma": "Disposición 218/2026",
+   "sumario": "DI-2026-218-APN-DGA#AABE",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352471/20261229",
+   "summary": {
+    "tema": "Organización del Estado",
+    "tipo": "Licitación o contrato",
+    "resumen": "La Agencia de Administración de Bienes del Estado declaró desierta la Subasta Pública 392-0033-SPU25, porque nadie se inscribió, y autorizó una nueva subasta (392-0102-SPU26) para vender un departamento de 61,90 m2 en el 3º piso de Lavalle 605 y Florida 502, en CABA, decomisado en una causa penal. El valor base de venta fijado por el Tribunal de Tasaciones es de $70.200.000 (unos USD 45.584), y lo recaudado, descontados los gastos, se entregará al Tribunal Oral en lo Penal Económico Nº 1.",
+    "afecta_a": "Potenciales compradores del inmueble y, de forma indirecta, el Tribunal Oral en lo Penal Económico Nº 1 que recibirá los fondos",
+    "relevancia": "baja",
+    "por_que": "Es la venta de un único inmueble decomisado mediante un procedimiento administrativo de rutina, sin efectos generales sobre la población."
+   }
+  },
+  {
+   "id": "352472",
+   "rubro": "DISPOSICIONES",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL OESTE",
+   "norma": "Disposición 99/2026",
+   "sumario": "DI-2026-99-E-ARCA-DIROES#SDGOPIM",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352472/20261229",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "ARCA fijó un nuevo orden de reemplazo para cuando la jefatura de la División Fiscalización N° 1 de la Dirección Regional Oeste no pueda ejercer, con tres funcionarios en orden de prioridad. Deja sin efecto la disposición de diciembre de 2024 que regulaba lo mismo.",
+    "afecta_a": "Personal de la División Fiscalización N° 1 de la Dirección Regional Oeste de ARCA (DGI), en particular los funcionarios designados como reemplazantes",
+    "relevancia": "baja",
+    "por_que": "Es una designación interna de reemplazos dentro de una unidad administrativa, sin impacto directo en contribuyentes."
+   }
+  },
+  {
+   "id": "352473",
+   "rubro": "DISPOSICIONES",
+   "organismo": "MINISTERIO DE JUSTICIA - SUBSECRETARÍA DE GESTIÓN ADMINISTRATIVA",
+   "norma": "Disposición 565/2026",
+   "sumario": "DI-2026-565-APN-SSGA#MJ",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352473/20261229",
+   "summary": {
+    "tema": "Designaciones y personal",
+    "tipo": "Designación o renuncia",
+    "resumen": "Se prorroga por 180 días hábiles, desde el 22 de octubre de 2026, la designación transitoria de Paula Susana Pelosi como Directora de la Dirección de Registraciones y Publicidad del Registro de la Propiedad Inmueble de la Capital Federal, con el pago de la Función Ejecutiva Nivel III. La medida se toma porque el proceso de selección para cubrir el cargo no pudo tramitarse.",
+    "afecta_a": "Paula Susana Pelosi y el personal de la Dirección de Registraciones y Publicidad del Registro de la Propiedad Inmueble de la Capital Federal",
+    "relevancia": "baja",
+    "por_que": "Es una prórroga de designación de un cargo puntual dentro de la administración, sin cambios generales para la población."
+   }
+  },
+  {
+   "id": "352474",
+   "rubro": "DISPOSICIONES",
+   "organismo": "PREFECTURA NAVAL ARGENTINA",
+   "norma": "Disposición 1544/2026",
+   "sumario": "DISFC-2026-1544-APN-PNA#MSG",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352474/20261229",
+   "summary": {
+    "tema": "Transporte e infraestructura",
+    "tipo": "Modificación de regulación",
+    "resumen": "La Prefectura Naval Argentina actualiza los valores unidad de los aranceles y de la tasa anual de renovación de matrícula para buques y artefactos navales, fijándolos en $463 desde el 1° de enero de 2027. Según el texto, el aumento se basa en la variación del peso argentino oro y en la inflación de 2025 y 2026.",
+    "afecta_a": "Propietarios de buques y artefactos navales inscriptos en la Matrícula Nacional, y usuarios de los Registros de Buques de la Prefectura Naval Argentina.",
+    "relevancia": "media",
+    "por_que": "Afecta a un sector específico (titulares de embarcaciones y trámites náuticos) y no a la población en general, aunque implica un cambio de costos para ese grupo."
+   }
+  },
+  {
+   "id": "352475",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "BANCO DE LA NACIÓN ARGENTINA",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352475/20261229",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Otro",
+    "resumen": "El Banco de la Nación publica las tasas que cobra en préstamos con caución de certificados de obra, que desde el 28/01/2026 serán TAMAR más 6 puntos para MiPyMEs y más 6,50 para el resto, además de tablas de tasa activa y de descuento para empresas. Las fechas del aviso se mezclan (tablas de diciembre de 2026 junto a un inicio en enero de 2026), así que conviene confirmar los vigentes en bna.com.ar.",
+    "afecta_a": "Empresas constructoras y clientes que piden préstamos con certificados de obra, y empresas (MiPyMEs y grandes) que descuentan documentos en el Banco Nación.",
+    "relevancia": "media",
+    "por_que": "Cambia el costo del crédito para un sector específico, aunque no afecta a la población en general."
+   }
+  },
+  {
+   "id": "352476",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352476/20261229",
+   "summary": {
+    "tema": "Comercio e industria",
+    "tipo": "Sanción",
+    "resumen": "La Aduana de La Rioja notificó una resolución definitiva en un sumario por importar un vehículo a consumo sin cumplir los requisitos aduaneros. Le ordena a la persona involucrada pagar en 15 días una multa de $1.309.383,92 y los tributos de importación, que suman USD 8.216, y decomisa el vehículo (un Chevrolet TrailBlazer de origen Chile). El texto del monto en letras no coincide con la cifra en números, así que conviene verificarlo en el original.",
+    "afecta_a": "Una persona física identificada en el expediente, importadora del vehículo; también sirve de referencia para quienes importan vehículos o mercadería sin declarar.",
+    "relevancia": "baja",
+    "por_que": "Es un caso individual de sanción aduanera, sin efectos generales sobre la población ni sobre una regulación nueva."
+   }
+  },
+  {
+   "id": "352477",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352477/20261229",
+   "summary": {
+    "tema": "Justicia",
+    "tipo": "Trámite administrativo",
+    "resumen": "La Aduana de La Rioja cita a 19 personas para que, en un plazo de 10 días hábiles, presenten sus defensas y ofrezcan pruebas por presuntas infracciones al Código Aduanero (artículo 987), con constitución de domicilio en la ciudad. Si no contestan, la mercadería se pondría a disposición de la Secretaría General de la Presidencia, y pagar el mínimo de la multa extingue la acción penal.",
+    "afecta_a": "19 personas citadas por la Aduana de La Rioja por presunta infracción aduanera, identificadas en el aviso por su nombre y DNI",
+    "relevancia": "baja",
+    "por_que": "Es un trámite administrativo de sumarios que alcanza a casos individuales y no cambia reglas generales para la población."
+   }
+  },
+  {
+   "id": "352478",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352478/20261229",
+   "summary": {
+    "tema": "Comercio e industria",
+    "tipo": "Sanción",
+    "resumen": "La Aduana de La Rioja notifica resoluciones definitivas de 14 sumarios contenciosos por presuntas infracciones aduaneras (arts. 987 y 970 del Código Aduanero). Cada persona citada tiene 15 días desde la notificación para pagar la multa mínima impuesta, que va de unos $105.000 a más de $5.300.000 según el caso, y algunas también tienen tributos en dólares. Pueden apelar ante el Tribunal Fiscal o demandar ante el Juzgado Federal de La Rioja. El aviso no describe la conducta investigada.",
+    "afecta_a": "Personas físicas citadas en 14 sumarios contenciosos de la Aduana La Rioja (fueron publicados en el Boletín Oficial del 29/12/2026).",
+    "relevancia": "baja",
+    "por_que": "Son notificaciones individuales de sanciones aduaneras puntuales, sin cambios de alcance general para la población."
+   }
+  },
+  {
+   "id": "352479",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352479/20261229",
+   "summary": {
+    "tema": "Comercio e industria",
+    "tipo": "Trámite administrativo",
+    "resumen": "La Aduana de La Rioja notifica resoluciones extintivas en siete sumarios contenciosos por presuntas infracciones aduaneras (artículos 987 y 995 del Código Aduanero). Cada notificado tiene 15 días desde la notificación para apelar ante el Tribunal Fiscal de la Nación o demandar ante el Juzgado Federal de La Rioja. El aviso no detalla los hechos ni los montos, y la fecha de publicación que figura en el texto es confusa.",
+    "afecta_a": "Siete personas físicas identificadas por nombre y DNI en el aviso, todas vinculadas a sumarios por infracciones aduaneras en La Rioja.",
+    "relevancia": "baja",
+    "por_que": "Son notificaciones individuales de procedimientos sancionatorios puntuales, sin efecto general sobre la población."
+   }
+  },
+  {
+   "id": "352480",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352480/20261229",
+   "summary": {
+    "tema": "Impuestos",
+    "tipo": "Sanción",
+    "resumen": "La Aduana de Río Grande inició un proceso por una presunta infracción aduanera (art. 970 inc. 1 del Código Aduanero) relacionada con un vehículo importado. Las dos personas notificadas deben pagar de forma voluntaria el mínimo de la multa posible, equivalente a $6.150.711,62, más USD 6.938,20 en concepto de tributos, o presentar su defensa y pruebas en 10 días hábiles. El aviso no indica si hay una sanción definida todavía.",
+    "afecta_a": "Dos personas físicas notificadas por la Aduana de Río Grande, presuntamente vinculadas con la importación irregular de un vehículo",
+    "relevancia": "baja",
+    "por_que": "Es un caso individual de control aduanero que no cambia reglas generales para la población."
+   }
+  },
+  {
+   "id": "352481",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352481/20261229",
+   "summary": {
+    "tema": "Comercio e industria",
+    "tipo": "Sanción",
+    "resumen": "La Aduana de Río Grande de ARCA le corre vista a Tania Yulisa Gimenez por presunta infracción al artículo 991 del Código Aduanero y le ofrece pagar voluntariamente $1.100.160, que equivale al valor en plaza de la mercadería involucrada, como mínimo de la multa. Tiene 10 días hábiles desde la notificación para defenderse y presentar pruebas. El texto tiene fechas que no cierran (firmado el 29/10/2026 y publicado el 29/12/2026), así que conviene verificarlas en el original.",
+    "afecta_a": "Tania Yulisa Gimenez, CUIL 23-45134583-4, presunta responsable de la infracción aduanera",
+    "relevancia": "baja",
+    "por_que": "Es una medida puntual contra una persona en un caso individual, aunque el monto es considerable."
+   }
+  },
+  {
+   "id": "352482",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352482/20261229",
+   "summary": {
+    "tema": "Comercio e industria",
+    "tipo": "Sanción",
+    "resumen": "La Aduana de Río Grande le corre vista a un particular por una presunta infracción aduanera (art. 970 del Código Aduanero) vinculada a un vehículo importado. Le exige pagar un mínimo de multa de $821.987,60 más USD 565,77 en concepto de tributos, y le da 10 días hábiles desde la notificación para presentar su defensa y pruebas. El aviso es un caso individual y no aclara bien las fechas, ya que la resolución figura del 7/10/2026 y la publicación del 29/12/2026.",
+    "afecta_a": "Un particular señalado como presunto responsable de la infracción, y personas que importen rodados por vía aduanera",
+    "relevancia": "baja",
+    "por_que": "Es un procedimiento sancionatorio puntual sobre un caso individual, sin alcance general para la población ni para el sector."
+   }
+  },
+  {
+   "id": "352483",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352483/20261229",
+   "summary": {
+    "tema": "Agro",
+    "tipo": "Trámite administrativo",
+    "resumen": "El Instituto Nacional de Tecnología Agropecuaria (INTA) pidió registrar una nueva variedad de canola llamada JUANA INTA en el Registro Nacional de la Propiedad de Cultivares. Cualquier interesado puede presentar impugnaciones dentro de los 30 días de publicado el aviso, y el texto no indica si el registro ya fue aprobado.",
+    "afecta_a": "Obtentores de semillas, productores de canola y terceros interesados que quieran impugnar la solicitud",
+    "relevancia": "baja",
+    "por_que": "Es un trámite administrativo de registro de una variedad puntual que sólo interesa a un sector especializado."
+   }
+  },
+  {
+   "id": "352484",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352484/20261229",
+   "summary": {
+    "tema": "Organización del Estado",
+    "tipo": "Sanción",
+    "resumen": "La Superintendencia de Seguros de la Nación declara que Gonzalo Martín Campici no puede ser accionista de empresas aseguradoras ni reaseguradoras, por estar alcanzado por una causal de impedimento del Reglamento General de la Actividad Aseguradora. El aviso no detalla los motivos concretos; la resolución completa no está incluida en el texto y solo puede consultarse en el sitio del organismo o en su sede.",
+    "afecta_a": "Gonzalo Martín Campici (DNI 24.216.253) y, en la práctica, entidades aseguradoras y reaseguradoras que pudieran tener o buscar accionistas vinculados a él.",
+    "relevancia": "baja",
+    "por_que": "Es una medida puntual sobre una persona en particular, sin efectos generales para el resto del mercado asegurador."
+   }
+  },
+  {
+   "id": "352485",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352485/20261229",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Otro",
+    "resumen": "La Superintendencia de Seguros de la Nación declara que Flavia Romina Ward no puede ocupar cargos en los órganos de administración, fiscalización o alta gerencia de aseguradoras y reaseguradoras, por encontrarse en una causal prevista en el Reglamento General de la Actividad Aseguradora. El aviso no detalla los hechos que motivan la medida y remite a la resolución completa, que no está incluida en el texto publicado.",
+    "afecta_a": "Flavia Romina Ward y, en general, quienes ocupan o aspiran a ocupar cargos directivos en entidades aseguradoras y reaseguradoras",
+    "relevancia": "baja",
+    "por_que": "Es una medida individual que afecta a una sola persona dentro de un sector específico, sin impacto en el público en general."
+   }
+  },
+  {
+   "id": "352486",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352486/20261229",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Sanción",
+    "resumen": "La Superintendencia de Seguros de la Nación resolvió que Héctor Omar Mosteiro no puede ocupar cargos en los órganos de administración, fiscalización o alta gerencia de aseguradoras y reaseguradoras, por encuadrar en una causal prevista en el Reglamento General de la Actividad Aseguradora. El aviso no detalla los fundamentos concretos; la resolución completa figura en el sitio kronos.ssn.gob.ar.",
+    "afecta_a": "Héctor Omar Mosteiro y, indirectamente, las entidades aseguradoras y reaseguradoras que podrían contratarlo en cargos directivos",
+    "relevancia": "baja",
+    "por_que": "Afecta a una única persona en un caso individual, aunque se trata de una medida dentro de un sector regulado."
+   }
+  },
+  {
+   "id": "352487",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352487/20261229",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Sanción",
+    "resumen": "La Superintendencia de Seguros de la Nación declara impedida a María Valeria Cervini para ocupar cargos en los órganos de administración, fiscalización o alta gerencia de aseguradoras y reaseguradoras, por una causal prevista en el reglamento general de la actividad aseguradora. El aviso no detalla los hechos concretos que motivaron la medida; el texto completo puede consultarse en el sitio de la SSN.",
+    "afecta_a": "María Valeria Cervini y, en términos generales, personas que quieran ocupar cargos directivos en entidades aseguradoras y reaseguradoras",
+    "relevancia": "baja",
+    "por_que": "Es una medida puntual sobre una persona en particular y no cambia reglas generales para el resto del mercado."
+   }
+  },
+  {
+   "id": "352488",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352488/20261229",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Trámite administrativo",
+    "resumen": "La Superintendencia de Seguros de la Nación inscribió a la sociedad SAFECORP Sociedad de Productores Asesores de Seguros S.R.L. en el Registro de Sociedades de Productores de Seguros, habilitándola a hacer intermediación en seguros en todo el país y en todos los ramos. El aviso no indica una fecha de vigencia distinta a la de su publicación.",
+    "afecta_a": "SAFECORP Sociedad de Productores Asesores de Seguros S.R.L. y sus clientes del sector asegurador",
+    "relevancia": "baja",
+    "por_que": "Es una inscripción administrativa puntual de una sola empresa, sin cambios generales en derechos ni obligaciones."
+   }
+  },
+  {
+   "id": "352489",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352489/20261229",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Trámite administrativo",
+    "resumen": "La Superintendencia de Seguros de la Nación inscribió a la sociedad ORGANIZACIÓN GLINKA SOCIEDAD DE PRODUCTORES ASESORES DE SEGUROS S.R.L. en el Registro de Sociedades de Productores de Seguros, habilitándola a intermediar en seguros en todo el país y en todas las ramas. La resolución es del 28/12/2026 y se publicó el 29/12/2026.",
+    "afecta_a": "La sociedad inscripta y sus eventuales clientes que contraten seguros a través de ella",
+    "relevancia": "baja",
+    "por_que": "Es una inscripción administrativa de rutina que solo habilita a una empresa particular, sin cambios generales de reglas."
+   }
+  },
+  {
+   "id": "352490",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352490/20261229",
+   "summary": {
+    "tema": "Economía y finanzas",
+    "tipo": "Otro",
+    "resumen": "La Superintendencia de Seguros de la Nación resolvió que FICSA S.A. no puede ser accionista de empresas aseguradoras ni reaseguradoras, porque está incursa en una causal de impedimento del Reglamento General de la Actividad Aseguradora. La resolución es del 28/12/2026 y se publicó el 29/12/2026; el aviso no detalla los fundamentos del caso, que figuran en el expediente completo.",
+    "afecta_a": "FICSA S.A. (CUIT 30-71003249-8) y las entidades aseguradoras y reaseguradoras en las que pudiera tener participación accionaria",
+    "relevancia": "media",
+    "por_que": "Es una decisión sectorial sobre el régimen de accionistas del mercado asegurador, aunque alcanza a una sola empresa."
+   }
+  },
+  {
+   "id": "352491",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352491/20261229",
+   "summary": {
+    "tema": "Organización del Estado",
+    "tipo": "Designación o renuncia",
+    "resumen": "La Superintendencia de Seguros de la Nación inscribió a la sociedad GRUPO SPILERE SOCIEDAD DE PRODUCTORES ASESORES DE SEGUROS - S.A. en el Registro de Sociedades de Productores de Seguros, habilitándola para hacer intermediación de seguros en todo el país y en todas las ramas. La resolución del 28/12/2026 no cambia reglas generales, solo otorga una habilitación particular.",
+    "afecta_a": "La empresa GRUPO SPILERE SOCIEDAD DE PRODUCTORES ASESORES DE SEGUROS - S.A. y sus futuros clientes que contraten seguros a través de ella.",
+    "relevancia": "baja",
+    "por_que": "Es una inscripción individual de una empresa en un registro, sin efectos generales para la población."
+   }
+  },
+  {
+   "id": "352492",
+   "rubro": "AVISOS OFICIALES",
+   "organismo": "TRIBUNAL FISCAL DE LA NACIÓN",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352492/20261229",
+   "summary": {
+    "tema": "Otros",
+    "tipo": "Trámite administrativo",
+    "resumen": "Es un aviso judicial del Tribunal Fiscal de la Nación en un expediente de apelación de la empresa Compañía Tebas SA: se la notifica por edictos que su abogado renunció a la representación y que tiene 10 días para nombrar un apoderado o presentarse, si no la causa sigue en rebeldía.",
+    "afecta_a": "Compañía Tebas SA, su abogado Daniel N. Malvestiti y el Fisco Nacional como parte del juicio.",
+    "relevancia": "baja",
+    "por_que": "Es un trámite procesal puntual entre partes de un expediente particular, sin efectos para la población general."
+   }
+  },
+  {
+   "id": "352493",
+   "rubro": "AVISOS OFICIALES - ANTERIOR",
+   "organismo": "MINISTERIO DE SALUD",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352493/20261229",
+   "summary": {
+    "tema": "Salud",
+    "tipo": "Trámite administrativo",
+    "resumen": "El Ministerio de Salud cita al representante legal de DISPENSARIO S.A.U. para que, en 10 días desde la publicación, se presente en el Departamento de Faltas Sanitarias a revisar un expediente y preparar su defensa por una presunta infracción a los artículos 2, 4 y 18 de la Ley 17.565. Si no comparece, lo juzgarán en rebeldía. El aviso no informa qué infracción concreta se le atribuye ni prevé una sanción todavía.",
+    "afecta_a": "El representante legal de DISPENSARIO S.A.U. (CUIT 30-71751861-2)",
+    "relevancia": "baja",
+    "por_que": "Es una citación de procedimiento que afecta a una sola empresa y todavía no define ninguna sanción."
+   }
+  },
+  {
+   "id": "352494",
+   "rubro": "AVISOS OFICIALES - ANTERIOR",
+   "organismo": "MINISTERIO DE SALUD - SECRETARÍA NACIONAL DE DISCAPACIDAD",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352494/20261229",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Trámite administrativo",
+    "resumen": "La Secretaría Nacional de Discapacidad cita a las personas que cobran Pensiones No Contributivas por Invalidez Laboral alcanzadas por la Resolución 3954/2026 a presentarse dentro de los 30 días hábiles desde el día siguiente a la última publicación (29/12/2026) para actualizar sus datos o pedir la rehabilitación de la prestación. Si no se presentan, la prestación podría caducarse. El texto no detalla qué grupo exacto queda alcanzado, porque el anexo con el listado se mantiene reservado.",
+    "afecta_a": "Titulares de Pensiones No Contributivas por Invalidez Laboral alcanzados por la Resolución 3954/2026",
+    "relevancia": "alta",
+    "por_que": "Puede terminar en la caducidad de una prestación para un grupo de beneficiarios que debe presentarse en un plazo corto, aunque el alcance exacto no se puede verificar en el aviso."
+   }
+  },
+  {
+   "id": "352495",
+   "rubro": "AVISOS OFICIALES - ANTERIOR",
+   "organismo": "MINISTERIO DE SALUD - SECRETARÍA NACIONAL DE DISCAPACIDAD",
+   "norma": "Aviso Oficial",
+   "sumario": "",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352495/20261229",
+   "summary": {
+    "tema": "Trabajo y seguridad social",
+    "tipo": "Trámite administrativo",
+    "resumen": "La Secretaría Nacional de Discapacidad cita a los titulares de Pensiones No Contributivas por Invalidez Laboral alcanzados por la Resolución 3955/2026 para que, dentro de 30 días hábiles desde su notificación, actualicen sus datos y presenten documentación médica actualizada, bajo apercibimiento de suspender el pago si no lo hacen. El anexo con el listado de personas queda reservado por confidencialidad, así que cada persona debe consultar por los canales oficiales si está comprendida.",
+    "afecta_a": "Titulares de Pensiones No Contributivas por Invalidez Laboral alcanzados por la Resolución 3955/2026",
+    "relevancia": "media",
+    "por_que": "Afecta a un grupo específico, pero implica riesgo de suspensión de la prestación si no cumplen con el trámite en el plazo fijado."
+   }
+  }
+ ]
+}
